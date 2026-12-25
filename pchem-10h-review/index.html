@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>贵州大学《物理化学（短学时）》10小时冲刺复习系统</title>
+  <style>
+    :root {
+      --background: #FAF8F4;
+      --content: #F3EFE8;
+      --card: #FFFFFF;
+      --border: #E2DBD0;
+      --card-border: #EAE4DA;
+      --foreground: #1C1917;
+      --muted-foreground: #57534E;
+      --placeholder: #A8A29E;
+      --primary: #0F766E;
+      --primary-foreground: #FFFFFF;
+      --secondary: #ECE7DE;
+      --secondary-foreground: #292524;
+      --link: #0F766E;
+      --success: #059669;
+      --warning: #B45309;
+      --error: #DC2626;
+      --chart-1: #0F766E;
+      --chart-2: #0284C7;
+      --chart-3: #D97706;
+      --chart-4: #4F46E5;
+      --chart-5: #BE185D;
+      --chart-6: #059669;
+    }
+    [data-theme="dark"] {
+      --background: #111317;
+      --content: #181C22;
+      --card: #1E232B;
+      --border: #2E3540;
+      --card-border: #282E38;
+      --foreground: #F1F5F9;
+      --muted-foreground: #94A3B8;
+      --placeholder: #64748B;
+      --primary: #2DD4BF;
+      --primary-foreground: #0B1416;
+      --secondary: #262C36;
+      --secondary-foreground: #E2E8F0;
+      --link: #5EEAD4;
+      --success: #34D399;
+      --warning: #FBBF24;
+      --error: #F87171;
+      --chart-1: #14B8A6;
+      --chart-2: #38BDF8;
+      --chart-3: #F59E0B;
+      --chart-4: #818CF8;
+      --chart-5: #F472B6;
+      --chart-6: #34D399;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif; font-size: 16px; }
+    body { margin: 0; padding: 0; background: var(--background); color: var(--foreground); line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    button, input, select { font-family: inherit; color: inherit; }
+    button { cursor: pointer; background: transparent; border: none; }
+    a { color: inherit; text-decoration: none; }
+    ul { margin: 0; padding: 0; list-style: none; }
+    h1, h2, h3, p { margin: 0; }
+    table { border-collapse: collapse; }
+    input[type="text"], input[type="number"], select { outline: none; }
+
+    /* Layout & Spacing */
+    .hidden { display: none !important; }
+    .block { display: block; }
+    .inline-block { display: inline-block; }
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .flex-1 { flex: 1 1 0%; }
+    .shrink-0 { flex-shrink: 0; }
+    .items-center { align-items: center; }
+    .items-start { align-items: flex-start; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .gap-1 { gap: 0.25rem; }
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .space-y-1 > * + * { margin-top: 0.25rem; }
+    .space-y-1\.5 > * + * { margin-top: 0.375rem; }
+    .space-y-2 > * + * { margin-top: 0.5rem; }
+    .space-y-2\.5 > * + * { margin-top: 0.625rem; }
+    .space-y-3 > * + * { margin-top: 0.75rem; }
+    .space-y-4 > * + * { margin-top: 1rem; }
+    .space-y-5 > * + * { margin-top: 1.25rem; }
+
+    .sticky { position: sticky; }
+    .top-0 { top: 0; }
+    .z-30 { z-index: 30; }
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .m-0 { margin: 0; }
+    .mt-0\.5 { margin-top: 0.125rem; }
+    .mt-1 { margin-top: 0.25rem; }
+    .mt-1\.5 { margin-top: 0.375rem; }
+    .mt-2 { margin-top: 0.5rem; }
+    .mt-3 { margin-top: 0.75rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+    .ml-1 { margin-left: 0.25rem; }
+    .mr-1 { margin-right: 0.25rem; }
+    .p-0 { padding: 0; }
+    .p-1\.5 { padding: 0.375rem; }
+    .p-2 { padding: 0.5rem; }
+    .p-2\.5 { padding: 0.625rem; }
+    .p-3 { padding: 0.75rem; }
+    .p-3\.5 { padding: 0.875rem; }
+    .p-4 { padding: 1rem; }
+    .p-5 { padding: 1.25rem; }
+    .p-6 { padding: 1.5rem; }
+    .px-1 { padding-left: 0.25rem; padding-right: 0.25rem; }
+    .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+    .pt-1 { padding-top: 0.25rem; }
+    .pt-2 { padding-top: 0.5rem; }
+    .pt-3 { padding-top: 0.75rem; }
+    .pb-1 { padding-bottom: 0.25rem; }
+    .pb-2 { padding-bottom: 0.5rem; }
+    .pb-3 { padding-bottom: 0.75rem; }
+    .pb-12 { padding-bottom: 3rem; }
+    .pl-1\.5 { padding-left: 0.375rem; }
+
+    .w-full { width: 100%; }
+    .w-16 { width: 4rem; }
+    .w-36 { width: 9rem; }
+    .max-w-2xl { max-width: 42rem; }
+    .max-w-6xl { max-width: 72rem; }
+    .min-w-0 { min-width: 0; }
+    .min-w-\[200px\] { min-width: 200px; }
+    .min-h-screen { min-height: 100vh; }
+    .min-h-\[260px\] { min-height: 260px; }
+    .h-1\.5 { height: 0.375rem; }
+    .h-2 { height: 0.5rem; }
+    .h-6 { height: 1.5rem; }
+    .h-full { height: 100%; }
+
+    /* Typography */
+    .text-xs { font-size: 0.75rem; line-height: 1.125rem; }
+    .text-sm { font-size: 0.875rem; line-height: 1.35rem; }
+    .text-base { font-size: 1rem; line-height: 1.5rem; }
+    .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+    .font-normal { font-weight: 400; }
+    .font-medium { font-weight: 500; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .font-sans { font-family: inherit; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .tracking-tight { letter-spacing: -0.02em; }
+    .leading-relaxed { line-height: 1.65; }
+    .text-left { text-align: left; }
+    .text-center { text-align: center; }
+    .underline { text-decoration: underline; }
+    .line-through { text-decoration: line-through; }
+    .whitespace-nowrap { white-space: nowrap; }
+    .whitespace-pre-line { white-space: pre-line; }
+    .select-none { user-select: none; }
+    .align-top { vertical-align: top; }
+
+    /* Colors & Surfaces */
+    .bg-transparent { background-color: transparent; }
+    .bg-\[var\(--background\)\] { background-color: var(--background); }
+    .bg-\[var\(--background\)\]\/95 { background-color: color-mix(in srgb, var(--background) 95%, transparent); }
+    .bg-\[var\(--card\)\] { background-color: var(--card); }
+    .bg-\[var\(--content\)\] { background-color: var(--content); }
+    .bg-\[var\(--primary\)\] { background-color: var(--primary); }
+    .bg-\[var\(--secondary\)\] { background-color: var(--secondary); }
+    .bg-\[var\(--success\)\] { background-color: var(--success); }
+    .bg-\[var\(--warning\)\] { background-color: var(--warning); }
+    .bg-\[var\(--error\)\] { background-color: var(--error); }
+    .bg-\[var\(--success\)\]\/15 { background-color: color-mix(in srgb, var(--success) 15%, transparent); }
+    .bg-\[var\(--warning\)\]\/15 { background-color: color-mix(in srgb, var(--warning) 15%, transparent); }
+    .bg-\[var\(--error\)\]\/15 { background-color: color-mix(in srgb, var(--error) 15%, transparent); }
+
+    .text-\[var\(--foreground\)\] { color: var(--foreground); }
+    .text-\[var\(--muted-foreground\)\] { color: var(--muted-foreground); }
+    .text-\[var\(--primary\)\] { color: var(--primary); }
+    .text-\[var\(--primary-foreground\)\] { color: var(--primary-foreground); }
+    .text-\[var\(--secondary-foreground\)\] { color: var(--secondary-foreground); }
+    .text-\[var\(--link\)\] { color: var(--link); }
+    .text-\[var\(--success\)\] { color: var(--success); }
+    .text-\[var\(--warning\)\] { color: var(--warning); }
+    .text-\[var\(--error\)\] { color: var(--error); }
+    .placeholder\:text-\[var\(--placeholder\)\]::placeholder { color: var(--placeholder); }
+    .accent-\[var\(--primary\)\] { accent-color: var(--primary); }
+
+    /* Borders & Radius */
+    .border { border: 1px solid var(--border); }
+    .border-t { border-top: 1px solid var(--border); }
+    .border-b { border-bottom: 1px solid var(--border); }
+    .border-l { border-left: 1px solid var(--border); }
+    .border-\[var\(--border\)\] { border-color: var(--border); }
+    .border-\[var\(--card-border\)\] { border-color: var(--card-border); }
+    .border-\[var\(--success\)\] { border-color: var(--success); }
+    .border-\[var\(--warning\)\] { border-color: var(--warning); }
+    .border-\[var\(--error\)\] { border-color: var(--error); }
+    .divide-y > * + * { border-top: 1px solid var(--card-border); }
+    .rounded { border-radius: 0.25rem; }
+    .rounded-md { border-radius: 0.375rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-full { border-radius: 9999px; }
+
+    /* Effects & Interaction */
+    .overflow-hidden { overflow: hidden; }
+    .overflow-x-auto { overflow-x: auto; }
+    .backdrop-blur { backdrop-filter: blur(8px); }
+    .cursor-pointer { cursor: pointer; }
+    .transition { transition: all 0.15s ease; }
+    .transition-all { transition: all 0.25s ease; }
+    .duration-300 { transition-duration: 300ms; }
+    .hover\:opacity-80:hover { opacity: 0.8; }
+    .hover\:opacity-85:hover { opacity: 0.85; }
+    .hover\:opacity-90:hover { opacity: 0.9; }
+    .hover\:underline:hover { text-decoration: underline; }
+    .hover\:bg-\[var\(--secondary\)\]:hover { background-color: var(--secondary); }
+    .hover\:bg-\[var\(--content\)\]\/60:hover { background-color: color-mix(in srgb, var(--content) 60%, transparent); }
+    .hover\:border-\[var\(--primary\)\]:hover { border-color: var(--primary); }
+    .hover\:text-\[var\(--error\)\]:hover { color: var(--error); }
+    .focus\:border-\[var\(--primary\)\]:focus { border-color: var(--primary); }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:p-8 { padding: 2rem; }
+      .sm\:text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+      .sm\:text-2xl { font-size: 1.5rem; line-height: 2rem; }
+      .sm\:w-24 { width: 6rem; }
+      .sm\:w-44 { width: 11rem; }
+    }
+    @media (min-width: 768px) {
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lg\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .lg\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+      .lg\:col-span-2 { grid-column: span 2 / span 2; }
+    }
+  </style>
+
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    .formula-tex {
+      font-family: "Cambria Math", "STIX Two Math", "Times New Roman", Georgia, serif;
+      letter-spacing: 0.01em;
+    }
+    .mask-blur {
+      filter: blur(7px);
+      user-select: none;
+      cursor: pointer;
+      transition: filter 0.2s ease;
+    }
+    .mask-blur:hover, .mask-blur.revealed {
+      filter: blur(0);
+      user-select: text;
+    }
+    .tab-strip::-webkit-scrollbar { height: 4px; }
+    .tab-strip::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
+    .card-flip-wrap { perspective: 1000px; }
+    .card-flip-inner {
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .fade-in { animation: fadeIn 0.2s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0 min-h-screen">
+  <!-- Sticky Top Bar -->
+  <header class="sticky top-0 z-30 bg-[var(--background)]/95 backdrop-blur border-b border-[var(--border)]">
+    <div class="max-w-6xl mx-auto px-4 py-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="text-base sm:text-lg font-bold tracking-tight text-[var(--foreground)]">贵州大学 · 物理化学（短学时）10h冲刺复习</h1>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)] border border-[var(--border)]">酿酒与食品工程学院</span>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] mt-0.5">教材：安燕主编《物理化学》第2版 · 选择20 + 填空20 + 判断10 + 简答20 + 计算30 = 100分</p>
+        </div>
+
+        <!-- Compact Timer & Progress -->
+        <div class="flex items-center gap-2 flex-wrap">
+          <button id="themeToggle" onclick="toggleTheme()" class="px-2.5 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs font-medium hover:bg-[var(--secondary)]" title="切换浅色/深色模式">🌙 深色</button>
+          <div class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs">
+            <span class="text-[var(--muted-foreground)]">专注计时</span>
+            <span id="timerDisplay" class="font-mono font-semibold text-sm tabular-nums text-[var(--foreground)]">25:00</span>
+            <button id="timerToggle" onclick="toggleTimer()" class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-medium hover:opacity-90">开始</button>
+            <button onclick="resetTimer()" class="px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-80" title="重置">↺</button>
+            <select id="timerPreset" onchange="setTimerPreset(this.value)" class="bg-transparent text-xs text-[var(--muted-foreground)] border-l border-[var(--border)] pl-1.5 focus:outline-none">
+              <option value="25">25m 番茄</option>
+              <option value="50">50m 冲刺</option>
+              <option value="120">120m 模考</option>
+              <option value="5">5m 休息</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs">
+            <span class="text-[var(--muted-foreground)]">总进度</span>
+            <div class="w-16 sm:w-24 h-2 rounded-full bg-[var(--secondary)] overflow-hidden">
+              <div id="overallBar" class="h-full bg-[var(--primary)] transition-all duration-300" style="width: 0%"></div>
+            </div>
+            <span id="overallPct" class="font-mono font-semibold tabular-nums">0%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Tabs -->
+      <nav class="tab-strip flex items-center gap-1.5 mt-3 overflow-x-auto pb-1 whitespace-nowrap" role="tablist">
+        <button data-tab="roadmap" onclick="switchTab('roadmap')" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-medium transition">1. 10h冲刺路线</button>
+        <button data-tab="formulas" onclick="switchTab('formulas')" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-medium transition">2. 公式速查 & 防坑</button>
+        <button data-tab="flashcards" onclick="switchTab('flashcards')" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-medium transition">3. 50条名词闪卡</button>
+        <button data-tab="exams" onclick="switchTab('exams')" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-medium transition">4. 3套模拟卷实战</button>
+        <button data-tab="calc" onclick="switchTab('calc')" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-medium transition">5. 物化公式验算器</button>
+        <button data-tab="mistakes" onclick="switchTab('mistakes')" class="nav-btn px-3 py-1.5 rounded-lg text-xs font-medium transition">6. 错题本 & 考前5分钟 <span id="mistakeBadge" class="ml-1 px-1.5 py-0.5 rounded-full bg-[var(--error)] text-[var(--primary-foreground)] text-xs hidden">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Constant Reference Strip (Collapsible) -->
+  <div class="max-w-6xl mx-auto px-4 pt-3">
+    <details class="bg-[var(--card)] border border-[var(--border)] rounded-xl text-xs">
+      <summary class="px-3.5 py-2 cursor-pointer flex items-center justify-between gap-2 font-medium text-[var(--foreground)] select-none">
+        <span>⚡ 常驻速查条：符号约定（⚠️ W 方向与大学物理相反！）& 常用常数</span>
+        <span class="text-[var(--muted-foreground)] font-normal">点击展开/收起</span>
+      </summary>
+      <div class="px-3.5 pb-3 pt-1 border-t border-[var(--card-border)] grid grid-cols-1 md:grid-cols-2 gap-2.5">
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--warning)]">核心符号约定（全卷统一）</div>
+          <ul class="space-y-1 text-[var(--muted-foreground)] leading-relaxed">
+            <li>• <b class="text-[var(--foreground)]">Q</b>：系统吸热为正（&gt;0），放热为负（&lt;0）</li>
+            <li>• <b class="text-[var(--error)]">W（头号易错！）</b>：环境对系统做功为正（压缩 &gt;0），系统对外做功为负（膨胀 &lt;0），故 <span class="formula-tex text-[var(--foreground)] font-semibold">ΔU = Q + W</span></li>
+            <li>• <b class="text-[var(--foreground)]">状态函数</b>：<i>U, H, S, G, A</i> 只与始末态有关（d）；<i>Q, W</i> 是途径函数（δ）</li>
+            <li>• <b class="text-[var(--foreground)]">标准态 θ</b>：气体 <i>p</i><sup>θ</sup> = 100 kPa 理想气体；液/固为同温同压纯物质</li>
+          </ul>
+        </div>
+        <div class="space-y-1">
+          <div class="font-semibold text-[var(--primary)]">考试必背常数</div>
+          <div class="grid grid-cols-2 gap-1.5 text-[var(--foreground)] font-mono">
+            <div class="p-1.5 rounded bg-[var(--content)] border border-[var(--card-border)]">R = 8.314 J·mol<sup>−1</sup>·K<sup>−1</sup></div>
+            <div class="p-1.5 rounded bg-[var(--content)] border border-[var(--card-border)]">F = 96485 C·mol<sup>−1</sup></div>
+            <div class="p-1.5 rounded bg-[var(--content)] border border-[var(--card-border)]">p<sup>θ</sup> = 100 kPa</div>
+            <div class="p-1.5 rounded bg-[var(--content)] border border-[var(--card-border)]">2.303RT/F ≈ 0.05916 V (298K)</div>
+            <div class="p-1.5 rounded bg-[var(--content)] border border-[var(--card-border)]">k = 1.381×10<sup>−23</sup> J·K<sup>−1</sup></div>
+            <div class="p-1.5 rounded bg-[var(--content)] border border-[var(--card-border)]">ln2 ≈ 0.693 · ln10 ≈ 2.303</div>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 py-4 pb-12">
+    <!-- TAB 1: ROADMAP -->
+    <section id="panel-roadmap" class="tab-panel space-y-4 fade-in">
+      <!-- Exam Structure & Strategy Banner -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="lg:col-span-2 bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <h2 class="text-base font-bold">10小时科学通关策略（按“投入产出比”排兵布阵）</h2>
+            <button onclick="resetAllProgress()" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--error)] underline">清空学习记录</button>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            短学时《物理化学》只考 8 个精选章节，规律极强。<b class="text-[var(--foreground)]">前 6 小时吃透高频公式与套路（占 80%+ 分值），中间 1.5 小时用闪卡过完 50 名词 + 12 简答，最后 2.5 小时刷穿 3 套仿真卷并清零错题</b>。每完成一项就打勾，所有进度自动保存在浏览器本地。
+          </p>
+          <!-- Visual Score Breakdown -->
+          <div class="space-y-1.5 pt-1">
+            <div class="flex justify-between text-xs text-[var(--muted-foreground)]">
+              <span>试卷分值构成（满分 100 分 / 120 分钟）</span>
+              <span class="font-mono">客观题 50分 · 主观题 50分</span>
+            </div>
+            <div class="w-full h-6 rounded-lg overflow-hidden flex text-xs font-semibold text-[var(--primary-foreground)]">
+              <div style="width:20%; background:var(--chart-1)" class="flex items-center justify-center" title="选择题 10题×2分">选择20</div>
+              <div style="width:20%; background:var(--chart-2)" class="flex items-center justify-center" title="填空题 10空×2分">填空20</div>
+              <div style="width:10%; background:var(--chart-3)" class="flex items-center justify-center" title="判断题 10题×1分">判10</div>
+              <div style="width:20%; background:var(--chart-4)" class="flex items-center justify-center" title="简答题 4题×5分">简答20</div>
+              <div style="width:30%; background:var(--chart-5)" class="flex items-center justify-center" title="计算题 3题×10分">计算30</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between space-y-3">
+          <div>
+            <h3 class="text-sm font-bold mb-2">实时备考仪表盘</h3>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)]">路线任务</div>
+                <div id="statTasks" class="text-base font-bold font-mono mt-0.5">0 / 18</div>
+              </div>
+              <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)]">名词已掌握</div>
+                <div id="statCards" class="text-base font-bold font-mono mt-0.5">0 / 50</div>
+              </div>
+              <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)]">客观题已刷</div>
+                <div id="statQuiz" class="text-base font-bold font-mono mt-0.5">0 / 90</div>
+              </div>
+              <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+                <div class="text-[var(--muted-foreground)]">待清零错题</div>
+                <div id="statWrong" class="text-base font-bold font-mono mt-0.5 text-[var(--error)]">0</div>
+              </div>
+            </div>
+          </div>
+          <button onclick="switchTab('exams')" class="w-full py-2 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold hover:opacity-90">直接去做模拟卷摸底 →</button>
+        </div>
+      </div>
+
+      <!-- 6-Stage Timeline -->
+      <div id="roadmapList" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- TAB 2: FORMULAS & PITFALLS -->
+    <section id="panel-formulas" class="tab-panel hidden space-y-4 fade-in">
+      <!-- Controls -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 flex-1 min-w-[200px]">
+          <input id="formulaSearch" type="text" oninput="renderFormulas()" placeholder="搜索公式、章节或关键词（如：范特霍夫、能斯特、半衰期、相律）..." class="w-full px-3 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs text-[var(--foreground)] placeholder:text-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]" />
+        </div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <label class="flex items-center gap-1.5 text-xs cursor-pointer select-none px-2.5 py-1.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+            <input id="maskFormulaToggle" type="checkbox" onchange="renderFormulas()" class="accent-[var(--primary)]" />
+            <span>默写自测模式（模糊公式，点击揭晓）</span>
+          </label>
+          <select id="formulaChapterFilter" onchange="renderFormulas()" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs text-[var(--foreground)]">
+            <option value="all">全部 8 个章节</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Core Calculation Chain Visual -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h2 class="text-sm font-bold">核心得分主链：从热力学数据 → 标准平衡常数（第 2、3、5 章串联必考）</h2>
+          <span class="text-xs text-[var(--muted-foreground)]">计算题最高频套路</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2 text-xs">
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--primary)]">① 求反应焓</div>
+            <div class="formula-tex font-semibold mt-1">Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup> = Σν<sub>B</sub>Δ<sub>f</sub><i>H</i><sub>m</sub><sup>θ</sup></div>
+            <div class="text-[var(--muted-foreground)] mt-1">产物 − 反应物；稳定单质 = 0</div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--primary)]">② 求反应熵</div>
+            <div class="formula-tex font-semibold mt-1">Δ<sub>r</sub><i>S</i><sub>m</sub><sup>θ</sup> = Σν<sub>B</sub><i>S</i><sub>m</sub><sup>θ</sup></div>
+            <div class="text-[var(--muted-foreground)] mt-1">注意单位常为 J·K<sup>−1</sup></div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--primary)]">③ 算吉布斯变</div>
+            <div class="formula-tex font-semibold mt-1">Δ<sub>r</sub><i>G</i><sub>m</sub><sup>θ</sup> = Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup> − <i>T</i>Δ<sub>r</sub><i>S</i><sub>m</sub><sup>θ</sup></div>
+            <div class="text-[var(--muted-foreground)] mt-1">务必统一为 J 或 kJ！</div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--primary)]">④ 求平衡常数</div>
+            <div class="formula-tex font-semibold mt-1"><i>K</i><sup>θ</sup> = exp(−Δ<sub>r</sub><i>G</i><sub>m</sub><sup>θ</sup> / <i>RT</i>)</div>
+            <div class="text-[var(--muted-foreground)] mt-1">Δ<sub>r</sub><i>G</i><sub>m</sub><sup>θ</sup> = −<i>RT</i> ln<i>K</i><sup>θ</sup></div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--warning)]">⑤ 非 298 K 换算</div>
+            <div class="formula-tex font-semibold mt-1">基尔霍夫 / 范特霍夫</div>
+            <div class="text-[var(--muted-foreground)] mt-1">无相变用 ∫Δ<i>C</i><sub>p</sub>d<i>T</i> 或两点式</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formula Chapters Container -->
+      <div id="formulaContainer" class="space-y-4"></div>
+
+      <!-- 10 Pitfalls & 6 Templates -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5">
+          <h3 class="text-sm font-bold text-[var(--error)]">⚠️ 十大考场必避易错坑（丢分重灾区）</h3>
+          <div id="pitfallsList" class="space-y-2 text-xs"></div>
+        </div>
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2.5">
+          <h3 class="text-sm font-bold text-[var(--primary)]">📝 6类计算题标准答题模板（按步骤给分！）</h3>
+          <p class="text-xs text-[var(--muted-foreground)]">阅卷标准：<b>列公式 → 代数值 → 出结果 → 写单位</b>，缺一步都可能扣分。</p>
+          <div id="templatesList" class="space-y-2 text-xs"></div>
+          <div class="pt-2 border-t border-[var(--card-border)] space-y-1.5 text-xs">
+            <div class="font-bold text-[var(--foreground)]">第一定律“四步法” & 第二定律套路</div>
+            <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-[var(--muted-foreground)] leading-relaxed">
+              <b class="text-[var(--foreground)]">一、四步法：</b>① 先判过程（恒温理想气体 Δ<i>U</i>=Δ<i>H</i>=0）→ ② 再算功（恒外压 −<i>p</i><sub>外</sub>Δ<i>V</i>；可逆 −<i>nRT</i>ln(<i>V</i><sub>2</sub>/<i>V</i><sub>1</sub>)；自由膨胀 0）→ ③ 算 Δ<i>U</i>=<i>Q</i>+<i>W</i> 或 <i>nC</i><sub>V,m</sub>Δ<i>T</i> → ④ 校验 <i>Q</i><sub>p</sub>=Δ<i>H</i>、<i>Q</i><sub>V</sub>=Δ<i>U</i> 与符号。<br/>
+              <b class="text-[var(--foreground)]">二、第二定律：</b>不可逆过程的 Δ<i>S</i>、Δ<i>G</i> 不能用实际 <i>Q</i>/<i>T</i>，必须设计<b>同始末态可逆路径</b>积分；恒温恒压看 Δ<i>G</i>，恒温恒容看 Δ<i>A</i>，孤立系统看 Δ<i>S</i><sub>iso</sub>。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: 50 FLASHCARDS -->
+    <section id="panel-flashcards" class="tab-panel hidden space-y-4 fade-in">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-2 flex-wrap">
+          <select id="fcChapter" onchange="filterFlashcards()" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs text-[var(--foreground)]">
+            <option value="all">全部章节（50条）</option>
+          </select>
+          <select id="fcStatus" onchange="filterFlashcards()" class="px-2.5 py-1.5 rounded-lg bg-[var(--content)] border border-[var(--border)] text-xs text-[var(--foreground)]">
+            <option value="all">全部状态</option>
+            <option value="unseen">未学习</option>
+            <option value="review">需复习（模糊/不会）</option>
+            <option value="known">已掌握</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="fcModeCardBtn" onclick="setFcMode('card')" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">翻卡背诵</button>
+          <button id="fcModeListBtn" onclick="setFcMode('list')" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]">列表速览</button>
+          <button onclick="shuffleFlashcards()" class="px-2.5 py-1.5 rounded-lg text-xs bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-80">随机打乱</button>
+        </div>
+      </div>
+
+      <!-- Single Card Study View -->
+      <div id="fcCardView" class="space-y-3">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-8 min-h-[260px] flex flex-col justify-between cursor-pointer select-none" onclick="flipCurrentCard()">
+          <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+            <span id="fcMeta">第 1 章 · 1 / 50</span>
+            <span id="fcStatusTag" class="px-2 py-0.5 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)]">未学习</span>
+          </div>
+          <div class="py-6 text-center space-y-4">
+            <div id="fcTerm" class="text-xl sm:text-2xl font-bold text-[var(--foreground)]">理想气体</div>
+            <div id="fcAnswerWrap" class="hidden max-w-2xl mx-auto text-left p-4 rounded-xl bg-[var(--content)] border border-[var(--card-border)] text-sm leading-relaxed text-[var(--foreground)]"></div>
+            <div id="fcHint" class="text-xs text-[var(--muted-foreground)]">先在脑海里回忆“是什么 + 条件/公式/区别”，再点击卡片（或按空格键）核对答案</div>
+          </div>
+          <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+            <span>答题口诀：写清定义 + 关键限定条件</span>
+            <span>点击卡片翻转</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <button onclick="stepCard(-1)" class="px-3.5 py-2 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs font-medium hover:bg-[var(--secondary)]">← 上一条</button>
+            <button onclick="stepCard(1)" class="px-3.5 py-2 rounded-lg bg-[var(--card)] border border-[var(--border)] text-xs font-medium hover:bg-[var(--secondary)]">下一条 →</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="markCard('review')" class="px-3.5 py-2 rounded-lg bg-[var(--warning)]/15 border border-[var(--warning)] text-[var(--warning)] text-xs font-semibold hover:opacity-85">模糊 / 进错题本</button>
+            <button onclick="markCard('known')" class="px-3.5 py-2 rounded-lg bg-[var(--success)]/15 border border-[var(--success)] text-[var(--success)] text-xs font-semibold hover:opacity-85">✓ 已掌握</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- List Quick View -->
+      <div id="fcListView" class="hidden space-y-2">
+        <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)] px-1">
+          <span>点击释义可单独显示/隐藏</span>
+          <label class="flex items-center gap-1.5 cursor-pointer">
+            <input id="fcListMask" type="checkbox" onchange="renderFcList()" class="accent-[var(--primary)]" />
+            <span>遮住释义自测</span>
+          </label>
+        </div>
+        <div id="fcListContainer" class="grid grid-cols-1 md:grid-cols-2 gap-2.5"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: 3 MOCK EXAMS -->
+    <section id="panel-exams" class="tab-panel hidden space-y-4 fade-in">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <button onclick="selectExam(0)" id="examTab0" class="exam-tab px-3 py-1.5 rounded-lg text-xs font-semibold">模拟卷 1 (2023-24)</button>
+          <button onclick="selectExam(1)" id="examTab1" class="exam-tab px-3 py-1.5 rounded-lg text-xs font-semibold">模拟卷 2 (2024-25)</button>
+          <button onclick="selectExam(2)" id="examTab2" class="exam-tab px-3 py-1.5 rounded-lg text-xs font-semibold">模拟卷 3 (2025-26)</button>
+        </div>
+        <div class="flex items-center gap-2 flex-wrap text-xs">
+          <span class="px-2.5 py-1 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">本卷已估分：<b id="examScoreNow" class="font-mono text-[var(--primary)]">0</b> / 100</span>
+          <button onclick="revealAllCurrentExam()" class="px-2.5 py-1.5 rounded-lg bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-80">展开本卷全部解析</button>
+          <button onclick="resetCurrentExam()" class="px-2.5 py-1.5 rounded-lg bg-[var(--secondary)] text-[var(--muted-foreground)] hover:text-[var(--error)]">重做本卷</button>
+        </div>
+      </div>
+
+      <!-- Exam Section Jump Links -->
+      <div class="flex items-center gap-1.5 overflow-x-auto pb-1 whitespace-nowrap text-xs">
+        <a href="#sec-mcq" class="px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)]">一、选择题 (20分)</a>
+        <a href="#sec-fill" class="px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)]">二、填空题 (20分)</a>
+        <a href="#sec-tf" class="px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)]">三、判断题 (10分)</a>
+        <a href="#sec-short" class="px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)]">四、简答题 (20分)</a>
+        <a href="#sec-calc" class="px-2.5 py-1 rounded-md bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)]">五、计算题 (30分)</a>
+      </div>
+
+      <div id="examContent" class="space-y-5"></div>
+    </section>
+
+    <!-- TAB 5: CALCULATORS -->
+    <section id="panel-calc" class="tab-panel hidden space-y-4 fade-in">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 text-xs text-[var(--muted-foreground)]">
+        <b class="text-[var(--foreground)]">互动公式验算台：</b>做计算题时用来实时校验结果与符号方向（全部按本课程符号约定与 <i>R</i> = 8.314, <i>F</i> = 96485 计算），帮助你瞬间理解参数变化对物理量的影响。
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <!-- Calc 1: Ideal Gas Isothermal Reversible -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold">1. 理想气体恒温可逆过程速算（第 2、3 章高频）</h3>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">物质的量 n (mol)</span>
+              <input id="c1_n" type="number" step="0.1" value="1" oninput="calcGas()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">温度 T (K)</span>
+              <input id="c1_T" type="number" step="1" value="300" oninput="calcGas()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">始态体积 V₁ (或 p₂)</span>
+              <input id="c1_v1" type="number" step="1" value="10" oninput="calcGas()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">末态体积 V₂ (或 p₁)</span>
+              <input id="c1_v2" type="number" step="1" value="20" oninput="calcGas()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+          </div>
+          <div id="c1_out" class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-xs font-mono space-y-1"></div>
+        </div>
+
+        <!-- Calc 2: Van 't Hoff / Arrhenius -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold">2. 范特霍夫 / 阿伦尼乌斯 变温换算（第 5、9 章必考）</h3>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">Δ<sub>r</sub>H<sub>m</sub><sup>θ</sup> 或 E<sub>a</sub> (kJ·mol<sup>−1</sup>)</span>
+              <input id="c2_E" type="number" step="1" value="80" oninput="calcTemp()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">初值 K₁<sup>θ</sup> 或 k₁</span>
+              <input id="c2_k1" type="number" step="any" value="0.001" oninput="calcTemp()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">温度 T₁ (K)</span>
+              <input id="c2_t1" type="number" step="1" value="300" oninput="calcTemp()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">温度 T₂ (K)</span>
+              <input id="c2_t2" type="number" step="1" value="400" oninput="calcTemp()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+          </div>
+          <div id="c2_out" class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-xs font-mono space-y-1"></div>
+        </div>
+
+        <!-- Calc 3: Nernst & Electrochemistry -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold">3. 298.15 K 原电池 & 能斯特速算（第 8 章必考）</h3>
+          <div class="grid grid-cols-3 gap-2 text-xs">
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">标准电动势 E<sup>θ</sup> (V)</span>
+              <input id="c3_E0" type="number" step="0.01" value="1.10" oninput="calcCell()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">转移电子数 z</span>
+              <input id="c3_z" type="number" step="1" value="2" oninput="calcCell()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">反应商 Q</span>
+              <input id="c3_Q" type="number" step="any" value="0.1" oninput="calcCell()" class="w-full px-2.5 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+          </div>
+          <div id="c3_out" class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-xs font-mono space-y-1"></div>
+        </div>
+
+        <!-- Calc 4: Phase Rule -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-sm font-bold">4. 相律自由度 f = C − P + 2 计算器（第 6 章送分）</h3>
+            <button onclick="fillCaCO3()" class="text-xs px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-80">填入 CaCO₃ 经典题</button>
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-xs">
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">物种数 S</span>
+              <input id="c4_S" type="number" min="1" value="3" oninput="calcPhase()" class="w-full px-2 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">独立反应 R</span>
+              <input id="c4_R" type="number" min="0" value="1" oninput="calcPhase()" class="w-full px-2 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">浓度限制 R'</span>
+              <input id="c4_Rp" type="number" min="0" value="0" oninput="calcPhase()" class="w-full px-2 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+            <label class="space-y-1">
+              <span class="text-[var(--muted-foreground)]">相数 P</span>
+              <input id="c4_P" type="number" min="1" value="3" oninput="calcPhase()" class="w-full px-2 py-1.5 rounded bg-[var(--content)] border border-[var(--border)] font-mono" />
+            </label>
+          </div>
+          <div id="c4_out" class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] text-xs font-mono space-y-1"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: MISTAKES & LAST 5 MIN -->
+    <section id="panel-mistakes" class="tab-panel hidden space-y-4 fade-in">
+      <!-- Last 5-min Emergency Sheet -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <h2 class="text-sm font-bold text-[var(--warning)]">🚀 考前最后 5 分钟极速口诀（进考场前扫一遍）</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs">
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--foreground)]">1. 功的符号别写反</div>
+            <div class="text-[var(--muted-foreground)] mt-1">膨胀对外做功 <b>W &lt; 0</b>，压缩环境做功 <b>W &gt; 0</b>；第一定律永远写 <b>ΔU = Q + W</b>。</div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--foreground)]">2. 溶质亨利，溶剂拉乌尔</div>
+            <div class="text-[var(--muted-foreground)] mt-1">稀溶液中：<b>溶剂</b>用拉乌尔（<i>p</i><sub>A</sub> = <i>p</i><sub>A</sub>*<i>x</i><sub>A</sub>），<b>溶质</b>用亨利（<i>p</i><sub>B</sub> = <i>k</i><sub>x</sub><i>x</i><sub>B</sub>）。三套卷全考了！</div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--foreground)]">3. 三个自发判据别串台</div>
+            <div class="text-[var(--muted-foreground)] mt-1">孤立系统 <b>ΔS<sub>iso</sub> ≥ 0</b>；恒温恒容 <b>dA ≤ 0</b>；恒温恒压 <b>dG ≤ 0</b>（后两者需只作体积功）。</div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--foreground)]">4. K<sup>θ</sup> 只认温度不认压</div>
+            <div class="text-[var(--muted-foreground)] mt-1">吸热升温 K<sup>θ</sup> 增，放热升温 K<sup>θ</sup> 减。催化剂、压力、浓度、惰气都不改 K<sup>θ</sup>！</div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--foreground)]">5. 惰性气体口诀</div>
+            <div class="text-[var(--muted-foreground)] mt-1"><b>恒容加惰气 → 不移动</b>；<b>恒压加惰气 → 等效减压 → 向气体分子数多的一侧移</b>。</div>
+          </div>
+          <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)]">
+            <div class="font-bold text-[var(--foreground)]">6. 半衰期秒判反应级数</div>
+            <div class="text-[var(--muted-foreground)] mt-1">零级正比 <i>c</i><sub>0</sub>/(2<i>k</i>)；<b>一级无关 ln2/<i>k</i></b>；二级反比 1/(<i>kc</i><sub>0</sub>)。<i>k</i> 单位 s<sup>−1</sup> 必为一级！</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mistake Book -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <h2 class="text-sm font-bold">我的自动错题本（刷题答错 + 标记“模糊”的名词自动汇集）</h2>
+          <button onclick="clearMistakes()" class="text-xs text-[var(--muted-foreground)] hover:text-[var(--error)] underline">全部移出错题本</button>
+        </div>
+        <div id="mistakesList" class="space-y-2.5"></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    // ===================== COMPLETE DATASET FROM 4 UPLOADED DOCX FILES =====================
+    const ROADMAP_STAGES = [
+      {
+        id: 's1', time: '0.0h – 1.0h', duration: '60 分钟', title: '阶段 1：急救底盘（符号防坑 + 气体 pVT）',
+        tag: '先排雷', color: 'var(--chart-1)', targetTab: 'formulas',
+        tip: '先把 W 的符号与大学物理彻底切割！这一步不稳，后面计算题全盘皆输。',
+        tasks: [
+          { id: 't1_1', text: '熟记顶部「符号约定」与 6 个必背常数（R, F, pθ, 0.05916V, ln2）' },
+          { id: 't1_2', text: '过完第 1 章理想气体 6 条公式（pV=nRT、分子平均平动动能、分压/分体积定律）' },
+          { id: 't1_3', text: '速览「十大易错点」建立全局避坑意识，背完第 1 章 3 条名词解释' }
+        ]
+      },
+      {
+        id: 's2', time: '1.0h – 3.0h', duration: '120 分钟', title: '阶段 2：热力学第一 & 第二定律（核心大头）',
+        tag: '占 ~40% 分值', color: 'var(--chart-2)', targetTab: 'formulas',
+        tip: '每学 50 分钟休息 10 分钟。重点打通“理想气体恒温可逆”与“水蒸发相变”两类必考计算题。',
+        tasks: [
+          { id: 't2_1', text: '掌握第一定律“四步法”：ΔU=Q+W、Qp=ΔH、QV=ΔU、迈耶公式、相变热、基尔霍夫' },
+          { id: 't2_2', text: '掌握第二定律：卡诺效率/制冷系数、熵增原理、ΔG/ΔA 判据、克拉佩龙与克-克方程' },
+          { id: 't2_3', text: '动手做模拟卷 1 计算题 1、2 与模拟卷 2 计算题 1（检验正负号和单位）' }
+        ]
+      },
+      {
+        id: 's3', time: '3.0h – 4.5h', duration: '90 分钟', title: '阶段 3：多组分热力学 + 化学平衡',
+        tag: '必考主链', color: 'var(--chart-3)', targetTab: 'formulas',
+        tip: '牢记“溶剂拉乌尔、溶质亨利”以及主链 ΔH/ΔS → ΔG → Kθ；把 N₂O₄ 解离度算分压模板写熟。',
+        tasks: [
+          { id: 't3_1', text: '分清偏摩尔量、化学势、拉乌尔定律 vs 亨利定律、三种标准态定义' },
+          { id: 't3_2', text: '打通化学平衡：等温方程、ΔrGmθ = −RT lnKθ、范特霍夫两点式、惰性气体影响' },
+          { id: 't3_3', text: '动手做模拟卷 1 计算题 3（N₂O₄解离）、模拟卷 2 计算题 2、模拟卷 3 计算题 3' }
+        ]
+      },
+      {
+        id: 's4', time: '4.5h – 6.0h', duration: '90 分钟', title: '阶段 4：高性价比提分三宝（相律 + 电化学 + 动力学）',
+        tag: '性价比最高', color: 'var(--chart-4)', targetTab: 'calc',
+        tip: '这 3 章公式极少、套路极死，90 分钟就能稳拿 30+ 分！可用“物化验算器”边调参边理解。',
+        tasks: [
+          { id: 't4_1', text: '15 分钟吃透相律 f=C−P+2、C=S−R−R′ 及 CaCO₃ 分解实例（模拟卷 3 计算题 2）' },
+          { id: 't4_2', text: '30 分钟吃透原电池 ΔrGm=−zFE、298K 能斯特方程 0.05916/z lgQ（模拟卷 3 计算题 1）' },
+          { id: 't4_3', text: '45 分钟吃透 0/1/2 级积分式与半衰期特征 + 阿伦尼乌斯两点式（模拟卷 2 计算题 3）' }
+        ]
+      },
+      {
+        id: 's5', time: '6.0h – 7.5h', duration: '90 分钟', title: '阶段 5：50 条名词闪卡 + 12 道简答题背诵',
+        tag: '主观题提分', color: 'var(--chart-5)', targetTab: 'flashcards',
+        tip: '不要死抄！用“翻卡背诵”快速过 50 条名词，秒会的标“已掌握”，卡壳的标“模糊”集中二刷。',
+        tasks: [
+          { id: 't5_1', text: '完成 50 条名词解释闪卡第 1 轮筛选（至少掌握 35+ 条）' },
+          { id: 't5_2', text: '通背 3 套模拟卷全部 12 道简答题踩分点（可逆过程、U/H只与T有关、熵增、G判据等）' },
+          { id: 't5_3', text: '开启公式页“默写自测模式”，抽查核心公式默写' }
+        ]
+      },
+      {
+        id: 's6', time: '7.5h – 10.0h', duration: '150 分钟', title: '阶段 6：3 套仿真卷全真刷题 + 错题清零',
+        tag: '决胜冲刺', color: 'var(--chart-6)', targetTab: 'exams',
+        tip: '至少选 1 套用顶部 120m 计时器闭卷刷完，另外 2 套快速过客观题并默写计算题第一步列式。',
+        tasks: [
+          { id: 't6_1', text: '刷完模拟卷 1 全部客观题（选择+填空+判断）并核对主观题步骤' },
+          { id: 't6_2', text: '刷完模拟卷 2 & 模拟卷 3 全部客观题（累计 90 道客观题）' },
+          { id: 't6_3', text: '进入「错题本 & 考前5分钟」清零所有错题与模糊名词，自信进考场！' }
+        ]
+      }
+    ];
+
+    const FORMULA_CHAPTERS = [
+      {
+        id: 'ch1', name: '第 1 章 · 气体的 pVT 性质', badge: '基础必会',
+        items: [
+          { name: '理想气体状态方程', formula: '<i>pV</i> = <i>nRT</i>', note: '低压高温适用；<i>T</i> 必须用开尔文 K' },
+          { name: '压力本质', formula: '<i>p</i> = (1/3)<i>Nmu</i><sup>2</sup>/<i>V</i> = (2/3)<i>n</i><i>ε̄</i>', note: '<i>n</i> = <i>N</i>/<i>V</i> 为分子数密度' },
+          { name: '温度与分子动能', formula: '<i>ε̄</i> = (3/2)<i>kT</i>；<i>p</i> = <i>nkT</i>', note: '平均平动动能只与 <i>T</i> 有关，与气体种类无关' },
+          { name: '道尔顿分压定律', formula: '<i>p</i><sub>B</sub> = <i>y</i><sub>B</sub>·<i>p</i>，<i>p</i> = Σ<i>p</i><sub>B</sub>', note: '只对理想气体混合物严格成立' },
+          { name: '阿马格分体积定律', formula: '<i>V</i><sub>B</sub> = <i>y</i><sub>B</sub>·<i>V</i>，<i>V</i> = Σ<i>V</i><sub>B</sub>', note: '只对理想气体混合物严格成立' },
+          { name: '摩尔分数', formula: '<i>y</i><sub>B</sub> = <i>n</i><sub>B</sub>/<i>n</i>', note: 'Σ<i>y</i><sub>B</sub> = 1' }
+        ]
+      },
+      {
+        id: 'ch2', name: '第 2 章 · 热力学第一定律（含相变与反应热）', badge: '计算大头',
+        items: [
+          { name: '第一定律', formula: 'Δ<i>U</i> = <i>Q</i> + <i>W</i>；d<i>U</i> = δ<i>Q</i> + δ<i>W</i>', note: '⚠️ <i>W</i> 为环境对系统做功，吸热为正' },
+          { name: '焓的定义', formula: '<i>H</i> = <i>U</i> + <i>pV</i>', note: '状态函数' },
+          { name: '恒容热 / 恒压热', formula: '<i>Q</i><sub>V</sub> = Δ<i>U</i>；<i>Q</i><sub>p</sub> = Δ<i>H</i>', note: '前提：封闭系统、只作体积功' },
+          { name: '理想气体 U、H', formula: '<i>U</i> = <i>U</i>(<i>T</i>)，<i>H</i> = <i>H</i>(<i>T</i>)', note: '理想气体恒温过程 Δ<i>U</i> = Δ<i>H</i> = 0' },
+          { name: '摩尔热容', formula: '<i>C</i><sub>V,m</sub> = (∂<i>U</i><sub>m</sub>/∂<i>T</i>)<sub>V</sub>，<i>C</i><sub>p,m</sub> = (∂<i>H</i><sub>m</sub>/∂<i>T</i>)<sub>p</sub>', note: '单位 J·mol<sup>−1</sup>·K<sup>−1</sup>' },
+          { name: '迈耶公式', formula: '<i>C</i><sub>p,m</sub> − <i>C</i><sub>V,m</sub> = <i>R</i>', note: '只对理想气体严格成立' },
+          { name: '体积功', formula: 'δ<i>W</i> = −<i>p</i><sub>外</sub>d<i>V</i>', note: '膨胀时 d<i>V</i> &gt; 0，故 <i>W</i> &lt; 0' },
+          { name: '恒温可逆功', formula: '<i>W</i> = −<i>nRT</i> ln(<i>V</i><sub>2</sub>/<i>V</i><sub>1</sub>) = <i>nRT</i> ln(<i>p</i><sub>2</sub>/<i>p</i><sub>1</sub>)', note: '理想气体恒温可逆' },
+          { name: '绝热可逆方程', formula: '<i>pV</i><sup>γ</sup> = 常量，<i>TV</i><sup>γ−1</sup> = 常量', note: 'γ = <i>C</i><sub>p,m</sub>/<i>C</i><sub>V,m</sub>，<i>Q</i> = 0' },
+          { name: '相变焓与相变熵', formula: 'Δ<sub>trs</sub><i>H</i> = <i>n</i>Δ<sub>trs</sub><i>H</i><sub>m</sub>；Δ<sub>trs</sub><i>S</i> = Δ<sub>trs</sub><i>H</i>/<i>T</i>', note: '恒温恒压可逆相变，Δ<sub>trs</sub><i>G</i> = 0' },
+          { name: '相变体积功与内能', formula: '<i>W</i> = −<i>p</i>Δ<i>V</i>；Δ<i>U</i> = Δ<i>H</i> − <i>p</i>Δ<i>V</i>', note: '液→气蒸发时常近似 <i>W</i> ≈ −<i>nRT</i>' },
+          { name: '反应热关系', formula: 'Δ<sub>r</sub><i>H</i> = Δ<sub>r</sub><i>U</i> + Δ<i>n</i>(g)<i>RT</i>', note: 'Δ<i>n</i>(g) 为反应气体计量数变化' },
+          { name: '反应进度', formula: 'ξ = (<i>n</i><sub>B</sub> − <i>n</i><sub>B,0</sub>)/ν<sub>B</sub>', note: '单位 mol；与所选物质无关，与方程式写法有关' },
+          { name: '生成焓法 / 燃烧焓法', formula: 'Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup> = Σν<sub>B</sub>Δ<sub>f</sub><i>H</i><sub>m</sub><sup>θ</sup>(B) = −Σν<sub>B</sub>Δ<sub>c</sub><i>H</i><sub>m</sub><sup>θ</sup>(B)', note: '稳定单质 Δ<sub>f</sub><i>H</i><sub>m</sub><sup>θ</sup> = 0；燃烧焓法注意负号！' },
+          { name: '基尔霍夫定律', formula: 'Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup>(<i>T</i><sub>2</sub>) = Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup>(<i>T</i><sub>1</sub>) + ∫Δ<sub>r</sub><i>C</i><sub>p,m</sub>d<i>T</i>', note: '前提：<i>T</i><sub>1</sub> ~ <i>T</i><sub>2</sub> 间无相变' }
+        ]
+      },
+      {
+        id: 'ch3', name: '第 3 章 · 热力学第二定律', badge: '核心主干',
+        items: [
+          { name: '卡诺热机效率', formula: 'η = 1 − <i>T</i><sub>2</sub>/<i>T</i><sub>1</sub>', note: '<i>T</i><sub>1</sub> 高温热源，<i>T</i><sub>2</sub> 低温热源（K），与工作物质无关' },
+          { name: '卡诺制冷系数', formula: 'ε = <i>T</i><sub>2</sub>/(<i>T</i><sub>1</sub> − <i>T</i><sub>2</sub>)', note: '逆卡诺循环' },
+          { name: '熵定义与克劳修斯不等式', formula: 'd<i>S</i> = δ<i>Q</i><sub>R</sub>/<i>T</i>；d<i>S</i> ≥ δ<i>Q</i>/<i>T</i>', note: '等号可逆，大于号不可逆' },
+          { name: '熵增原理', formula: 'Δ<i>S</i><sub>iso</sub> ≥ 0', note: '仅适用于孤立系统（系统+环境）；平衡时 <i>S</i> 最大' },
+          { name: '变温熵变', formula: '恒容 <i>nC</i><sub>V,m</sub>ln(<i>T</i><sub>2</sub>/<i>T</i><sub>1</sub>)；恒压 <i>nC</i><sub>p,m</sub>ln(<i>T</i><sub>2</sub>/<i>T</i><sub>1</sub>)', note: '纯物质无相变' },
+          { name: '理想混合熵', formula: 'Δ<sub>mix</sub><i>S</i> = −<i>R</i>Σ<i>n</i><sub>B</sub> ln<i>y</i><sub>B</sub> &gt; 0', note: '理想气体 / 理想溶液' },
+          { name: '第三定律与反应熵', formula: '<i>S</i>(0 K，完美晶体) = 0；Δ<sub>r</sub><i>S</i><sub>m</sub><sup>θ</sup> = Σν<sub>B</sub><i>S</i><sub>m</sub><sup>θ</sup>(B)', note: '由此得规定熵' },
+          { name: '亥姆霍兹函数 A', formula: '<i>A</i> ≡ <i>U</i> − <i>TS</i>；恒温恒容判据 d<i>A</i> ≤ 0', note: '恒温 Δ<i>A</i> = Δ<i>U</i> − <i>T</i>Δ<i>S</i>；只作体积功' },
+          { name: '吉布斯函数 G', formula: '<i>G</i> ≡ <i>H</i> − <i>TS</i>；恒温恒压判据 d<i>G</i> ≤ 0', note: '恒温 Δ<i>G</i> = Δ<i>H</i> − <i>T</i>Δ<i>S</i>；只作体积功' },
+          { name: '理想气体恒温 ΔG、ΔA', formula: 'Δ<i>G</i> = <i>nRT</i> ln(<i>p</i><sub>2</sub>/<i>p</i><sub>1</sub>)；Δ<i>A</i> = <i>nRT</i> ln(<i>V</i><sub>1</sub>/<i>V</i><sub>2</sub>)', note: '压缩 <i>p</i><sub>2</sub> &gt; <i>p</i><sub>1</sub> 时 Δ<i>G</i> &gt; 0；膨胀 Δ<i>G</i> &lt; 0' },
+          { name: '热力学四个基本方程', formula: 'd<i>U</i>=<i>T</i>d<i>S</i>−<i>p</i>d<i>V</i>；d<i>H</i>=<i>T</i>d<i>S</i>+<i>V</i>d<i>p</i>；d<i>A</i>=−<i>S</i>d<i>T</i>−<i>p</i>d<i>V</i>；d<i>G</i>=−<i>S</i>d<i>T</i>+<i>V</i>d<i>p</i>', note: '封闭系统、只作体积功（可导出麦克斯韦关系式）' },
+          { name: '吉布斯–亥姆霍兹方程', formula: '[∂(<i>G</i>/<i>T</i>)/∂<i>T</i>]<sub>p</sub> = −<i>H</i>/<i>T</i><sup>2</sup>', note: '由焓变求 <i>G</i> 的温度变化' },
+          { name: '克拉佩龙方程', formula: 'd<i>p</i>/d<i>T</i> = Δ<i>H</i><sub>m</sub>/(<i>T</i>Δ<i>V</i><sub>m</sub>)', note: '适用于任意单组分两相平衡' },
+          { name: '克劳修斯–克拉佩龙方程', formula: 'dln<i>p</i>/d<i>T</i> = Δ<i>H</i><sub>m</sub>/(<i>RT</i><sup>2</sup>)；ln(<i>p</i><sub>2</sub>/<i>p</i><sub>1</sub>) = −(Δ<i>H</i><sub>m</sub>/<i>R</i>)(1/<i>T</i><sub>2</sub> − 1/<i>T</i><sub>1</sub>)', note: '蒸气为理想气体、忽略凝聚相体积' }
+        ]
+      },
+      {
+        id: 'ch4', name: '第 4 章 · 多组分系统热力学', badge: '概念高频',
+        items: [
+          { name: '偏摩尔量', formula: '<i>Z</i><sub>B</sub> = (∂<i>Z</i>/∂<i>n</i><sub>B</sub>)<sub><i>T</i>,<i>p</i>,<i>n</i><sub>C≠B</sub></sub>', note: '广度性质对 <i>n</i><sub>B</sub> 偏导，随浓度变化' },
+          { name: '集合公式与吉布斯–杜亥姆', formula: '<i>Z</i> = Σ<i>n</i><sub>B</sub><i>Z</i><sub>B</sub>；Σ<i>n</i><sub>B</sub>d<i>Z</i><sub>B</sub> = 0', note: '恒温恒压' },
+          { name: '化学势与相平衡判据', formula: 'μ<sub>B</sub> = (∂<i>G</i>/∂<i>n</i><sub>B</sub>)<sub><i>T</i>,<i>p</i>,<i>n</i><sub>C≠B</sub></sub>；μ<sub>B</sub>(α) = μ<sub>B</sub>(β)', note: '物质自发由高 μ 相流向低 μ 相' },
+          { name: '理想气体与真实气体化学势', formula: 'μ<sub>B</sub> = μ<sub>B</sub><sup>θ</sup>(<i>T</i>) + <i>RT</i> ln(<i>p</i><sub>B</sub>/<i>p</i><sup>θ</sup>)；真实用 <i>f</i><sub>B</sub> = φ<sub>B</sub><i>p</i><sub>B</sub>', note: 'φ<sub>B</sub> 为逸度因子，低压下 φ<sub>B</sub> → 1' },
+          { name: '理想溶液化学势', formula: 'μ<sub>B</sub> = μ<sub>B</sub>*(l) + <i>RT</i> ln<i>x</i><sub>B</sub>', note: '标准态为同温同压纯液体' },
+          { name: '稀溶液溶质化学势', formula: 'μ<sub>B</sub> = μ<sub>B,m</sub><sup>θ</sup> + <i>RT</i> ln(<i>m</i><sub>B</sub>/<i>m</i><sup>θ</sup>)', note: '亨利标准态（假想纯溶质）' },
+          { name: '拉乌尔定律（溶剂！）', formula: '<i>p</i><sub>A</sub> = <i>p</i><sub>A</sub>*·<i>x</i><sub>A</sub>', note: '稀溶液中<b>溶剂</b>服从；理想溶液全浓度全组分服从' },
+          { name: '亨利定律（溶质！）', formula: '<i>p</i><sub>B</sub> = <i>k</i><sub>x</sub><i>x</i><sub>B</sub> = <i>k</i><sub>m</sub><i>m</i><sub>B</sub> = <i>k</i><sub>c</sub><i>c</i><sub>B</sub>', note: '稀溶液中<b>溶质</b>服从' },
+          { name: '理想混合性质', formula: 'Δ<sub>mix</sub><i>G</i> = <i>nRT</i>Σ<i>y</i><sub>B</sub>ln<i>y</i><sub>B</sub> &lt; 0；Δ<sub>mix</sub><i>S</i> = −<i>nR</i>Σ<i>y</i><sub>B</sub>ln<i>y</i><sub>B</sub> &gt; 0', note: 'Δ<sub>mix</sub><i>H</i> = 0，Δ<sub>mix</sub><i>V</i> = 0' }
+        ]
+      },
+      {
+        id: 'ch5', name: '第 5 章 · 化学平衡', badge: '计算高频',
+        items: [
+          { name: '化学反应等温方程', formula: 'Δ<sub>r</sub><i>G</i><sub>m</sub> = Δ<sub>r</sub><i>G</i><sub>m</sub><sup>θ</sup> + <i>RT</i> ln<i>Q</i><sub>p</sub>', note: '<i>Q</i><sub>p</sub> &lt; <i>K</i><sup>θ</sup> 正向自发；<i>Q</i><sub>p</sub> = <i>K</i><sup>θ</sup> 平衡' },
+          { name: '标准平衡常数与反应商', formula: '<i>K</i><sup>θ</sup> = ∏(<i>p</i><sub>B,eq</sub>/<i>p</i><sup>θ</sup>)<sup>ν<sub>B</sub></sup>；<i>Q</i><sub>p</sub> = ∏(<i>p</i><sub>B</sub>/<i>p</i><sup>θ</sup>)<sup>ν<sub>B</sub></sup>', note: '无量纲、只与 <i>T</i> 有关；纯固、纯液不写入' },
+          { name: '吉布斯与平衡常数', formula: 'Δ<sub>r</sub><i>G</i><sub>m</sub><sup>θ</sup> = −<i>RT</i> ln<i>K</i><sup>θ</sup>', note: '必考核心桥梁公式！' },
+          { name: '范特霍夫微分式', formula: 'dln<i>K</i><sup>θ</sup>/d<i>T</i> = Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup>/(<i>RT</i><sup>2</sup>)', note: 'Δ<i>H</i> &gt; 0 吸热升温 <i>K</i><sup>θ</sup> 增大；放热升温 <i>K</i><sup>θ</sup> 减小' },
+          { name: '范特霍夫积分式', formula: 'ln(<i>K</i><sub>2</sub><sup>θ</sup>/<i>K</i><sub>1</sub><sup>θ</sup>) = −(Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup>/<i>R</i>)(1/<i>T</i><sub>2</sub> − 1/<i>T</i><sub>1</sub>)', note: 'Δ<sub>r</sub><i>H</i><sub>m</sub><sup>θ</sup> 视为常数时使用' },
+          { name: '转化率与分解压', formula: 'α = (<i>n</i><sub>0</sub> − <i>n</i><sub>平衡</sub>)/<i>n</i><sub>0</sub>；<i>p</i><sub>d</sub> = <i>K</i><sup>θ</sup><i>p</i><sup>θ</sup>（单气体产物）', note: '分解压只与温度有关' }
+        ]
+      },
+      {
+        id: 'ch6', name: '第 6 章 · 相平衡（仅考相律）', badge: '10分钟稳拿',
+        items: [
+          { name: '相律一般式', formula: '<i>f</i> = <i>C</i> − <i>P</i> + 2', note: '<i>C</i> 独立组分数，<i>P</i> 相数，<i>f</i> 自由度；2 代表 <i>T, p</i>' },
+          { name: '独立组分数', formula: '<i>C</i> = <i>S</i> − <i>R</i> − <i>R</i>′', note: '<i>S</i> 物种数，<i>R</i> 独立化学反应数，<i>R</i>′ 独立浓度限制数' },
+          { name: '条件自由度', formula: '恒压 <i>f</i>* = <i>C</i> − <i>P</i> + 1；恒温恒压 <i>f</i>** = <i>C</i> − <i>P</i>', note: '固定一个强度变量就减 1' }
+        ]
+      },
+      {
+        id: 'ch8', name: '第 8 章 · 电化学（8.6 原电池热力学）', badge: '计算送分',
+        items: [
+          { name: '吉布斯与电动势', formula: 'Δ<sub>r</sub><i>G</i><sub>m</sub> = −<i>zFE</i>；Δ<sub>r</sub><i>G</i><sub>m</sub><sup>θ</sup> = −<i>zFE</i><sup>θ</sup>', note: '可逆电池；<i>z</i> 为转移电子数，<i>F</i> = 96485 C·mol<sup>−1</sup>' },
+          { name: '电池反应熵与可逆热', formula: 'Δ<sub>r</sub><i>S</i><sub>m</sub> = <i>zF</i>(∂<i>E</i>/∂<i>T</i>)<sub>p</sub>；<i>Q</i><sub>R</sub> = <i>T</i>Δ<sub>r</sub><i>S</i><sub>m</sub> = <i>zFT</i>(∂<i>E</i>/∂<i>T</i>)<sub>p</sub>', note: '由电动势温度系数求' },
+          { name: '电池反应焓', formula: 'Δ<sub>r</sub><i>H</i><sub>m</sub> = −<i>zFE</i> + <i>zFT</i>(∂<i>E</i>/∂<i>T</i>)<sub>p</sub>', note: '结合 Δ<i>G</i> = Δ<i>H</i> − <i>T</i>Δ<i>S</i> 推导' },
+          { name: '能斯特方程（通用 & 298K）', formula: '<i>E</i> = <i>E</i><sup>θ</sup> − (<i>RT</i>/<i>zF</i>)ln<i>Q</i> = <i>E</i><sup>θ</sup> − (0.05916 V/<i>z</i>)lg<i>Q</i>', note: '298.15 K 用常用对数 lg<i>Q</i>！纯固/液不入 <i>Q</i>' },
+          { name: '标准电动势与 Kθ', formula: '<i>E</i><sup>θ</sup> = (<i>RT</i>/<i>zF</i>)ln<i>K</i><sup>θ</sup>', note: '令 <i>E</i> = 0、<i>Q</i> = <i>K</i><sup>θ</sup> 即得' }
+        ]
+      },
+      {
+        id: 'ch9', name: '第 9 章 · 化学动力学基础', badge: '计算高频',
+        items: [
+          { name: '反应速率与速率方程', formula: '<i>r</i> = (1/ν<sub>B</sub>)d<i>c</i><sub>B</sub>/d<i>t</i>；<i>r</i> = <i>k</i>·<i>c</i><sub>A</sub><sup>α</sup><i>c</i><sub>B</sub><sup>β</sup>', note: '总级数 <i>n</i> = α + β；<i>k</i> 单位 (mol·dm<sup>−3</sup>)<sup>1−n</sup>·s<sup>−1</sup>' },
+          { name: '零级反应', formula: '<i>c</i><sub>0</sub> − <i>c</i> = <i>kt</i>；<i>t</i><sub>1/2</sub> = <i>c</i><sub>0</sub>/(2<i>k</i>)', note: '半衰期与 <i>c</i><sub>0</sub> 成正比' },
+          { name: '一级反应（最高频！）', formula: 'ln(<i>c</i><sub>0</sub>/<i>c</i>) = <i>kt</i>；<i>t</i><sub>1/2</sub> = ln2/<i>k</i>', note: '半衰期与 <i>c</i><sub>0</sub> 无关；<i>k</i> 单位 s<sup>−1</sup>；剩余比 <i>c</i>/<i>c</i><sub>0</sub> = e<sup>−kt</sup>' },
+          { name: '二级反应', formula: '1/<i>c</i> − 1/<i>c</i><sub>0</sub> = <i>kt</i>；<i>t</i><sub>1/2</sub> = 1/(<i>kc</i><sub>0</sub>)', note: '半衰期与 <i>c</i><sub>0</sub> 成反比' },
+          { name: '阿伦尼乌斯方程', formula: '<i>k</i> = <i>A</i>·exp[−<i>E</i><sub>a</sub>/(<i>RT</i>)]；ln<i>k</i> = ln<i>A</i> − <i>E</i><sub>a</sub>/(<i>RT</i>)', note: '作 ln<i>k</i>–1/<i>T</i> 图为直线，斜率 −<i>E</i><sub>a</sub>/<i>R</i>，截距 ln<i>A</i>' },
+          { name: '阿伦尼乌斯两点式', formula: 'ln(<i>k</i><sub>2</sub>/<i>k</i><sub>1</sub>) = (<i>E</i><sub>a</sub>/<i>R</i>)(1/<i>T</i><sub>1</sub> − 1/<i>T</i><sub>2</sub>)', note: '注意 1/<i>T</i><sub>1</sub> 在前！<i>E</i><sub>a</sub> 越大，速率对温度越敏感' }
+        ]
+      }
+    ];
+
+    const PITFALLS = [
+      '<b>W 的符号（头号杀手）：</b>本课程 W 为环境对系统做功，膨胀时 W &lt; 0、压缩时 W &gt; 0，与大学物理完全相反！',
+      '<b>Qp 与 QV 的前提：</b>Qp = ΔH、QV = ΔU 必须满足“只作体积功”，有电功等非体积功时都不成立。',
+      '<b>迈耶公式适用范围：</b>Cp,m − CV,m = R 只对理想气体；液/固体凝聚相近似 Cp,m ≈ CV,m。',
+      '<b>不可逆过程的熵变：</b>只有可逆过程才有 ΔS = Q/T；不可逆过程（如自由膨胀）必须设计同始末态可逆路径！',
+      '<b>ΔG 随温度变化：</b>ΔG = ΔH − TΔS 中 ΔH、ΔS 近似不变，但 TΔS 项使 ΔG 随 T 显著变化。',
+      '<b>Kθ 只与温度有关：</b>压力、浓度、催化剂、惰性气体都不改变 Kθ（压力/浓度只改变平衡位置）。',
+      '<b>惰性气体双重坑：</b>恒温恒容加惰气 → 分压不变，平衡不动；恒温恒压加惰气 → 体积增大如减压，平衡向气体计量数大的一侧移动！',
+      '<b>稀溶液双定律别反：</b>溶剂服从拉乌尔定律（pA = pA*xA），溶质服从亨利定律（pB = kx·xB）。',
+      '<b>能斯特方程的 Q 与 z：</b>纯固体、纯液体不写入 Q；z 是反应转移电子数，不是随便某个计量数；E 是强度性质，与方程式写法无关。',
+      '<b>半衰期与阿伦尼乌斯顺序：</b>一级半衰期与 c0 无关，零级正比、二级反比；ln(k2/k1) = (Ea/R)(1/T1 − 1/T2) 注意 1/T1 在前！'
+    ];
+
+    const TEMPLATES = [
+      { title: '1. 状态变化题', steps: '列始末态 (p₁,V₁,T₁) → (p₂,V₂,T₂) → 判过程选公式 → 代数值 → 注明正负号与单位' },
+      { title: '2. 反应热/熵/吉布斯题', steps: '写清反应式 → 取 ΔfHmθ、Smθ → 算 ΔrHmθ、ΔrSmθ → 统一单位算 ΔrGmθ → 求 Kθ 判方向' },
+      { title: '3. 化学平衡计算题', steps: '设解离度/转化率 α → 列平衡各物质的量与总 n → 求分压 yB·p → 代入 Kθ 解方程' },
+      { title: '4. 相律计算题', steps: '数物种 S → 找独立反应 R → 判浓度限制 R′（注意是否为纯物质分解导致同相比例限制）→ 代入 f=C−P+2' },
+      { title: '5. 原电池热力学题', steps: '写电池反应 → 确定转移电子数 z → ΔrGmθ=−zFEθ → Kθ=exp(zFEθ/RT) → 298K 能斯特算 E' },
+      { title: '6. 化学动力学题', steps: '由半衰期或 k 单位判级数 → 代积分式算 t1/2 或剩余率 → 阿伦尼乌斯两点式算变温 k₂' }
+    ];
+
+    // ALL 50 GLOSSARY TERMS VERBATIM FROM 01_物理化学_考前复习资料.docx
+    const FLASHCARDS = [
+      { id: 1, ch: '第1章 气体pVT', term: '理想气体', def: '分子本身不占体积、分子间除完全弹性碰撞外无相互作用力的气体模型；真实气体在低压、高温下接近理想气体。' },
+      { id: 2, ch: '第1章 气体pVT', term: '分压定律（道尔顿）', def: '理想气体混合物中，各组分单独占有容器时产生的压力称为分压；总压等于各组分分压之和：p = ΣpB，pB = yB·p。' },
+      { id: 3, ch: '第1章 气体pVT', term: '分体积定律（阿马格）', def: '理想气体混合物中，各组分在相同温度、总压下单独存在时占有的体积称为分体积；总体积等于各分体积之和：V = ΣVB，VB = yB·V。' },
+      { id: 4, ch: '第2章 热力学第一定律', term: '系统与环境', def: '热力学研究的对象称为系统，系统以外与其有能量或物质交换的部分称为环境；按交换情况分为敞开、封闭、孤立系统。' },
+      { id: 5, ch: '第2章 热力学第一定律', term: '状态函数', def: '只取决于系统始末状态、其变化值与途径无关的物理量，如 p、V、T、U、H、S、G；微小变化用全微分 d 表示。' },
+      { id: 6, ch: '第2章 热力学第一定律', term: '途径函数', def: '与变化途径有关的过程量，如热 Q 和功 W，其微小量用 δ 表示；循环一周后其值一般不为零。' },
+      { id: 7, ch: '第2章 热力学第一定律', term: '可逆过程', def: '系统与环境始终无限接近平衡、推动力无限小、无耗散，沿原路径逆向进行可完全复原的过程；可逆过程系统对外做功最大。' },
+      { id: 8, ch: '第2章 热力学第一定律', term: '焓（H）', def: '定义式 H = U + pV，是状态函数；恒压、只作体积功时 Qp = ΔH。' },
+      { id: 9, ch: '第2章 热力学第一定律', term: '热容', def: '系统温度升高 1 K 所吸收的热量；CV,m = (∂Um/∂T)V，Cp,m = (∂Hm/∂T)p，理想气体 Cp,m − CV,m = R。' },
+      { id: 10, ch: '第2章 热力学第一定律', term: '标准摩尔生成焓', def: '在标准态下，由稳定单质生成 1 mol 某物质时的焓变，记 ΔfHmθ；稳定单质的 ΔfHmθ = 0。' },
+      { id: 11, ch: '第2章 热力学第一定律', term: '标准摩尔燃烧焓', def: '在标准态下，1 mol 物质完全燃烧生成指定产物时的焓变，记 ΔcHmθ；有机物的燃烧焓一般为负。' },
+      { id: 12, ch: '第2章 热力学第一定律', term: '反应进度（ξ）', def: 'ξ = (nB − nB,0)/νB，单位 mol，表示反应按方程式进行了多少倍；其数值与所选物质无关，但与方程式的写法有关。' },
+      { id: 13, ch: '第2章 热力学第一定律', term: '基尔霍夫定律', def: 'ΔrHmθ(T2) = ΔrHmθ(T1) + ∫ΔrCp,m dT，描述标准摩尔反应焓随温度的变化；适用前提是温度区间内无相变。' },
+      { id: 14, ch: '第2章 热力学第一定律', term: '绝热过程', def: '系统与环境之间没有热量交换的过程，Q = 0；理想气体绝热可逆过程满足 pV^γ = 常量。' },
+      { id: 15, ch: '第3章 热力学第二定律', term: '热力学第二定律', def: '揭示自发过程方向和限度的定律。克劳修斯表述：热不能自动从低温物体传向高温物体；开尔文表述：不可能从单一热源吸热全部转化为功而不引起其他变化。' },
+      { id: 16, ch: '第3章 热力学第二定律', term: '卡诺循环', def: '由两个可逆等温过程和两个可逆绝热过程组成的循环；卡诺热机效率 η = 1 − T2/T1，只与高、低温热源温度有关。' },
+      { id: 17, ch: '第3章 热力学第二定律', term: '熵（S）', def: '状态函数，定义 dS = δQR/T；其物理意义是系统无序度的量度，可逆过程熵变等于可逆热温商。' },
+      { id: 18, ch: '第3章 热力学第二定律', term: '熵增原理', def: '孤立系统的熵永不减少：ΔSiso ≥ 0；等号对应可逆过程，大于号对应不可逆过程，这是判断自发过程方向的依据。' },
+      { id: 19, ch: '第3章 热力学第二定律', term: '热力学第三定律', def: '0 K 时任何完美晶体的熵等于零，即 S(0 K) = 0；由此可求得物质在任意温度下的规定熵。' },
+      { id: 20, ch: '第3章 热力学第二定律', term: '亥姆霍兹函数（A）', def: '定义式 A = U − TS，状态函数；恒温恒容、只作体积功时，自发过程 dA < 0，平衡时 dA = 0。' },
+      { id: 21, ch: '第3章 热力学第二定律', term: '吉布斯函数（G）', def: '定义式 G = H − TS，状态函数；恒温恒压、只作体积功时，自发过程 dG < 0，平衡时 dG = 0。' },
+      { id: 22, ch: '第3章 热力学第二定律', term: '麦克斯韦关系式', def: '由热力学基本方程的全微分条件导出的偏导数关系，如 (∂S/∂V)T = (∂p/∂T)V，用于把不可测的熵的偏导换成可测的 p、V、T 关系。' },
+      { id: 23, ch: '第3章 热力学第二定律', term: '克拉佩龙方程', def: '单组分两相平衡时 dp/dT = ΔHm/(TΔVm)，适用于任意两相平衡，由两相化学势相等导出。' },
+      { id: 24, ch: '第3章 热力学第二定律', term: '克劳修斯–克拉佩龙方程', def: '当蒸气视为理想气体、凝聚相体积可忽略时，dlnp/dT = ΔHm/(RT²)，用于计算蒸气压随温度的变化。' },
+      { id: 25, ch: '第4章 多组分热力学', term: '偏摩尔量', def: '在恒温恒压及其他组分物质的量不变的条件下，系统广度性质 Z 对组分 B 物质的量的偏导数，ZB = (∂Z/∂nB)T,p,nC≠B；其值随浓度而变。' },
+      { id: 26, ch: '第4章 多组分热力学', term: '化学势（μB）', def: '偏摩尔吉布斯函数，μB = (∂G/∂nB)T,p,nC≠B；多组分系统物质转移的推动力，物质自发由化学势高的相流向化学势低的相。' },
+      { id: 27, ch: '第4章 多组分热力学', term: '逸度（fB）', def: '真实气体化学势表达式中代替压力的物理量，fB = φB·pB，称为有效压力；标准态仍为温度 T、压力 pθ 的纯理想气体。' },
+      { id: 28, ch: '第4章 多组分热力学', term: '逸度因子（φB）', def: 'φB = fB/pB，表示真实气体偏离理想气体的程度；低压下 φB → 1，fB → pB。' },
+      { id: 29, ch: '第4章 多组分热力学', term: '拉乌尔定律', def: '稀溶液中溶剂的分压等于纯溶剂的饱和蒸气压乘以其摩尔分数：pA = pA*·xA。' },
+      { id: 30, ch: '第4章 多组分热力学', term: '亨利定律', def: '稀溶液中溶质的蒸气压与其浓度成正比：pB = kx,B·xB = km,B·mB = kc,B·cB，比例常数由溶质本性决定。' },
+      { id: 31, ch: '第4章 多组分热力学', term: '理想溶液', def: '全浓度范围内各组分都服从拉乌尔定律的溶液；微观上要求同种与异种分子间作用力相等，混合时 ΔmixH = 0、ΔmixV = 0。' },
+      { id: 32, ch: '第4章 多组分热力学', term: '标准态', def: '规定物质化学势为零点参照的状态：气体为 pθ = 100 kPa 下的纯理想气体；理想溶液组分为同温同压的纯液体；稀溶液溶质为按亨利定律外推的假想纯溶质。' },
+      { id: 33, ch: '第5章 化学平衡', term: '标准平衡常数（Kθ）', def: 'Kθ = ∏(pB,eq/pθ)^νB，无量纲，只与温度有关；纯固体、纯液体的活度取 1 不写入表达式。' },
+      { id: 34, ch: '第5章 化学平衡', term: '反应商（Qp）', def: '任意时刻各组分分压（或浓度）按计量数的幂次之积：Qp = ∏(pB/pθ)^νB；Qp < Kθ 时正向自发。' },
+      { id: 35, ch: '第5章 化学平衡', term: '范特霍夫方程', def: 'dlnKθ/dT = ΔrHmθ/(RT²)；吸热反应升温 Kθ 增大，放热反应升温 Kθ 减小。' },
+      { id: 36, ch: '第5章 化学平衡', term: '平衡转化率（α）', def: 'α = (n0 − n平衡)/n0，表示反应物已转化的百分数；同一 Kθ 下，起始投料不同，转化率也不同。' },
+      { id: 37, ch: '第5章 化学平衡', term: '分解压（pd）', def: '固体分解反应达平衡时气相的总压，如 CaCO3(s) ⇌ CaO(s) + CO2(g) 时 Kθ = p(CO2)/pθ，分解压只与温度有关。' },
+      { id: 38, ch: '第6章 相平衡', term: '相律', def: 'f = C − P + 2，描述平衡系统中自由度与独立组分数、相数的关系；恒压时 f* = C − P + 1。' },
+      { id: 39, ch: '第6章 相平衡', term: '自由度（f）', def: '在不引起新相生成或旧相消失的前提下，系统可以独立改变的强度变量的数目。' },
+      { id: 40, ch: '第6章 相平衡', term: '独立组分数（C）', def: 'C = S − R − R′，即物种数减去独立化学反应数和独立浓度限制条件数。' },
+      { id: 41, ch: '第8章 电化学', term: '原电池', def: '将化学能转化为电能的装置，由两个电极浸入电解质溶液组成，其化学反应可在恒温恒压下可逆进行。' },
+      { id: 42, ch: '第8章 电化学', term: '电动势（E）', def: '电池两极间由电池反应决定的电势差，记 E；可逆电池电动势 E 与反应吉布斯函数变的关系为 ΔrGm = −zFE。' },
+      { id: 43, ch: '第8章 电化学', term: '标准电动势（Eθ）', def: '所有参与反应的物质都处于标准态时的电池电动势 Eθ，满足 ΔrGmθ = −zFEθ。' },
+      { id: 44, ch: '第8章 电化学', term: '能斯特方程', def: 'E = Eθ − (RT/zF)lnQ；298.15 K 时为 E = Eθ − (0.05916 V/z)lgQ。它把电池电动势与反应商联系起来，E = 0 时达平衡。' },
+      { id: 45, ch: '第9章 化学动力学', term: '反应速率（r）', def: 'r = (1/νB)dcB/dt，恒容条件下定义，与所选物质无关；单位 mol·dm⁻³·s⁻¹。' },
+      { id: 46, ch: '第9章 化学动力学', term: '速率常数（k）', def: '速率方程 r = k·cA^α·cB^β 中的比例常数 k，与温度、催化剂有关，其单位随反应级数而变。' },
+      { id: 47, ch: '第9章 化学动力学', term: '反应级数（n）', def: '速率方程中各组分浓度幂次之和 n = α + β，由实验确定；基元反应的级数等于反应分子数。' },
+      { id: 48, ch: '第9章 化学动力学', term: '基元反应', def: '由反应物分子直接碰撞一步完成的反应；服从质量作用定律，级数等于反应分子数。' },
+      { id: 49, ch: '第9章 化学动力学', term: '半衰期（t1/2）', def: '反应物浓度降至初始浓度一半所需的时间；一级反应 t1/2 = ln2/k，与初浓度无关；零级、二级半衰期与初浓度有关。' },
+      { id: 50, ch: '第9章 化学动力学', term: '活化能 / 指前因子 / 阿伦尼乌斯方程', def: 'k = A·exp[−Ea/(RT)]。活化能 Ea 表示反应分子发生反应必须越过的最小能量（门槛），Ea 越大速率对温度越敏感；指前因子 A 与 k 同量纲，反映碰撞频率和位阻；作 lnk–1/T 图斜率为 −Ea/R。' }
+    ];
+
+    // ALL 3 COMPLETE MOCK EXAMS FROM 02/03/04 DOCX FILES
+    const EXAMS = [
+      {
+        id: 'exam1', title: '模拟卷 1（2023—2024学年第一学期）',
+        mcq: [
+          { q: '1. 理想气体分子模型的基本假设不包括（　）', opts: ['A. 分子本身不占体积', 'B. 分子间除碰撞外无相互作用', 'C. 碰撞为完全弹性', 'D. 分子间存在微弱引力'], ans: 3, exp: '理想气体模型假设分子不占体积、分子间无作用力、碰撞完全弹性，D 项与模型假设相反。' },
+          { q: '2. 1 mol 理想气体在 300 K 下恒温可逆膨胀，体积增大一倍，则环境对系统做的功为（　）', opts: ['A. −RT ln2', 'B. RT ln2', 'C. −RT', 'D. 0'], ans: 0, exp: 'W = −nRT ln(V2/V1) = −RT ln2 < 0，表示系统对外做功。' },
+          { q: '3. 下列物理量中属于状态函数的是（　）', opts: ['A. Q', 'B. W', 'C. H', 'D. Q + W'], ans: 2, exp: 'H（焓）是标准状态函数；Q、W 是途径函数（过程量）。注：虽第一定律 ΔU = Q + W，本题按标准答案选 C。' },
+          { q: '4. 理想气体向真空自由膨胀，下列结论正确的是（　）', opts: ['A. ΔU > 0', 'B. ΔS > 0', 'C. Q > 0', 'D. W > 0'], ans: 1, exp: '自由膨胀 W = 0、Q = 0，理想气体 ΔU = 0、ΔT = 0，但体积增大、混乱度增大，故 ΔS > 0。' },
+          { q: '5. 恒压条件下只作体积功时，系统的热效应等于（　）', opts: ['A. ΔU', 'B. ΔH', 'C. ΔG', 'D. ΔA'], ans: 1, exp: '恒压且只作体积功时 Qp = ΔH；恒容且只作体积功时 QV = ΔU。' },
+          { q: '6. 卡诺热机在 600 K 与 300 K 两个热源之间工作，其效率为（　）', opts: ['A. 25%', 'B. 50%', 'C. 75%', 'D. 100%'], ans: 1, exp: 'η = 1 − T2/T1 = 1 − 300/600 = 50%，只与两热源温度有关。' },
+          { q: '7. 理想气体恒温可逆压缩时，其吉布斯函数变 ΔG（　）', opts: ['A. 等于零', 'B. 大于零', 'C. 小于零', 'D. 无法判断'], ans: 1, exp: 'ΔG = nRT ln(p2/p1)，压缩时 p2 > p1，故 ΔG > 0。' },
+          { q: '8. 稀溶液中，拉乌尔定律适用于（　）', opts: ['A. 溶质', 'B. 溶剂', 'C. 溶质和溶剂', 'D. 两者均不适用'], ans: 1, exp: '稀溶液中溶剂服从拉乌尔定律 pA = pA*xA，溶质服从亨利定律。' },
+          { q: '9. 放热反应升高温度后，标准平衡常数 Kθ（　）', opts: ['A. 增大', 'B. 减小', 'C. 不变', 'D. 先增后减'], ans: 1, exp: '由范特霍夫方程，ΔrHmθ < 0 时 dlnKθ/dT < 0，升温 Kθ 减小。' },
+          { q: '10. 一级反应的半衰期与初始浓度（　）', opts: ['A. 成正比', 'B. 成反比', 'C. 无关', 'D. 平方成正比'], ans: 2, exp: '一级反应 t1/2 = ln2/k，与初始浓度无关，这是零级与二级所不具备的特征。' }
+        ],
+        fill: [
+          { q: '1. 理想气体状态方程 pV = ______。', ans: 'nRT', exp: 'pV = nRT，R = 8.314 J·mol⁻¹·K⁻¹。' },
+          { q: '2. 1 mol 理想气体 300 K 恒温可逆膨胀至体积的 2 倍，ΔS = ______ J·K⁻¹（ln2 = 0.693）。', ans: '5.76', exp: 'ΔS = nR ln(V2/V1) = 1×8.314×0.693 ≈ 5.76 J·K⁻¹。' },
+          { q: '3. 恒温恒压、只作体积功时，自发过程的判据是 ΔG ______ 0。', ans: '<', exp: '恒温恒压只作体积功时，ΔG < 0 自发，ΔG = 0 平衡。' },
+          { q: '4. 热力学第三定律规定，0 K 时完美晶体的熵为 ______。', ans: '0', exp: 'S(0 K，完美晶体) = 0。' },
+          { q: '5. 反应进度 ξ 的单位是 ______。', ans: 'mol', exp: 'ξ = (nB − nB,0)/νB，单位为 mol。' },
+          { q: '6. 标准压力 pθ = ______ kPa。', ans: '100', exp: '本课程标准态取 pθ = 100 kPa。' },
+          { q: '7. 理想溶液中组分 B 的化学势为 μB = μB* + ______。', ans: 'RT ln xB', exp: '理想溶液服从拉乌尔定律，化学势中组成项为 RT ln xB。' },
+          { q: '8. 范特霍夫方程为 dlnKθ/dT = ______。', ans: 'ΔrHmθ/(RT²)', exp: '吸热反应升温 Kθ 增大。' },
+          { q: '9. 相律的一般表达式为 f = ______。', ans: 'C − P + 2', exp: 'C 独立组分数，P 相数；恒压时为 C − P + 1。' },
+          { q: '10. 二级反应（A → 产物）的积分式为 1/c − 1/c0 = ______。', ans: 'kt', exp: '二级反应 1/c − 1/c0 = kt，半衰期 1/(kc0)。' }
+        ],
+        tf: [
+          { q: '1. 理想气体的内能只与温度有关。', ans: true, exp: '理想气体分子间无作用力，内能只是温度的函数。' },
+          { q: '2. 功和热都是状态函数。', ans: false, exp: '功和热是途径函数，与过程途径有关。' },
+          { q: '3. 可逆膨胀时系统对外做的功最大。', ans: true, exp: '可逆膨胀外压始终等于系统压力，每步对外做功最充分。' },
+          { q: '4. 理想气体恒温过程 ΔU = ΔH = 0。', ans: true, exp: '理想气体 U、H 只与温度有关。' },
+          { q: '5. 恒压、只作体积功时 Qp = ΔH。', ans: true, exp: '由 H = U + pV 与 W = −pΔV 导出。' },
+          { q: '6. 卡诺热机的效率与工作物质无关。', ans: true, exp: 'η = 1 − T2/T1，只由两热源温度决定。' },
+          { q: '7. 稀溶液中溶质服从拉乌尔定律。', ans: false, exp: '溶质服从亨利定律，溶剂才服从拉乌尔定律。' },
+          { q: '8. 标准平衡常数 Kθ 随压力增大而增大。', ans: false, exp: 'Kθ 只与温度有关，压力只改变平衡位置。' },
+          { q: '9. 一级反应的半衰期与初始浓度成正比。', ans: false, exp: '一级反应半衰期与初浓度无关。' },
+          { q: '10. 催化剂能改变反应的活化能，但不改变标准平衡常数。', ans: true, exp: '催化剂同等程度加快正、逆反应，不改变平衡。' }
+        ],
+        short: [
+          { q: '1. 简述可逆过程的特点，并说明为什么可逆膨胀过程系统对外做的功最大。', ans: '特点：① 推动力无限小，系统与环境始终无限接近平衡；② 过程中无摩擦、无耗散；③ 沿原路径逆向进行可使系统与环境完全复原。\n原因：膨胀时外压始终等于系统压力（或相差无限小），每一步系统克服的阻力最大，故 |W| 最大；若外压突然降到终压，一次膨胀做功最少。' },
+          { q: '2. 为什么理想气体的热力学能 U 和焓 H 只是温度的函数？由此可得什么结论？', ans: '原因：理想气体分子间没有相互作用力，内能中不含分子间势能，只有分子热运动动能，而动能只由温度决定，故 U = U(T)；由 H = U + pV 及 pV = nRT，H 也只与 T 有关。\n结论：理想气体任何恒温过程 ΔU = ΔH = 0；自由膨胀时 W = Q = 0，故 ΔU = 0、ΔT = 0。' },
+          { q: '3. 写出热力学第二定律的两种表述，并说明熵增原理。', ans: '克劳修斯表述：热不能自动地从低温物体传向高温物体。\n开尔文表述：不可能从单一热源吸热使其全部转化为功而不引起其他变化。\n熵增原理：孤立系统的熵永不减少，ΔSiso ≥ 0；等号对应可逆过程，大于号对应不可逆过程，是判断过程方向与限度的判据。' },
+          { q: '4. 写出范特霍夫方程，说明其意义及应用。', ans: '方程：dlnKθ/dT = ΔrHmθ/(RT²)。\n意义：温度对标准平衡常数的影响由反应焓决定，吸热反应升温 Kθ 增大，放热反应升温 Kθ 减小。\n应用：积分式 ln(K2θ/K1θ) = −(ΔrHmθ/R)(1/T2 − 1/T1)（ΔH 视为常数），可由一温度下的 Kθ 推算另一温度下的 Kθ。' }
+        ],
+        calc: [
+          {
+            q: '1. 1 mol 双原子理想气体（Cp,m = 3.5R）在 300 K 下恒温可逆膨胀，体积由 10 dm³ 变为 20 dm³。求：（1）W；（2）ΔU；（3）Q；（4）ΔH。',
+            steps: [
+              '（1）恒温可逆功：W = −nRT ln(V₂/V₁) = −1 × 8.314 × 300 × ln2 = −8.314 × 300 × 0.693 ≈ −1.73 × 10³ J（系统对外做功 1.73 kJ）',
+              '（2）理想气体恒温过程：ΔU = 0',
+              '（3）由热力学第一定律：Q = ΔU − W = 0 − (−1.73 × 10³) = +1.73 × 10³ J（系统吸热）',
+              '（4）理想气体恒温过程 H 只与 T 有关：ΔH = 0'
+            ]
+          },
+          {
+            q: '2. 1 mol 水在 373.15 K、100 kPa 下可逆蒸发为水蒸气，ΔvapHm = 40.67 kJ·mol⁻¹，蒸气视为理想气体、液体体积忽略。求：（1）W；（2）ΔU；（3）ΔS；（4）ΔG。',
+            steps: [
+              '（1）体积功：W = −pΔV ≈ −p·V(g) = −nRT = −1 × 8.314 × 373.15 ≈ −3.10 × 10³ J',
+              '（2）恒压可逆相变 Q = ΔH = 40.67 kJ；ΔU = Q + W = 40.67×10³ − 3.10×10³ ≈ 3.76 × 10⁴ J（37.6 kJ）',
+              '（3）相变熵：ΔS = ΔH/T = 40.67×10³ / 373.15 ≈ 109 J·K⁻¹',
+              '（4）恒温恒压可逆相变处于平衡态：ΔG = 0'
+            ]
+          },
+          {
+            q: '3. 298 K、100 kPa 下，1 mol N₂O₄(g) 部分解离：N₂O₄(g) ⇌ 2NO₂(g)，平衡时解离度 α = 0.50。求：（1）平衡分压；（2）标准平衡常数 Kθ；（3）该温度下 ΔrGmθ。',
+            steps: [
+              '列平衡组成：n(N₂O₄) = 1 − α = 0.5 mol，n(NO₂) = 2α = 1.0 mol，n总 = 1.5 mol',
+              '（1）摩尔分数与分压：y(N₂O₄) = 0.5/1.5 = 0.333，p(N₂O₄) = 33.3 kPa；y(NO₂) = 1.0/1.5 = 0.667，p(NO₂) = 66.7 kPa',
+              '（2）标准平衡常数：Kθ = [p(NO₂)/pθ]² / [p(N₂O₄)/pθ] = 0.667² / 0.333 = 1.33',
+              '（3）标准摩尔反应吉布斯函数变：ΔrGmθ = −RT lnKθ = −8.314 × 298 × ln1.33 ≈ −7.1 × 10² J·mol⁻¹ ≈ −0.71 kJ·mol⁻¹'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'exam2', title: '模拟卷 2（2024—2025学年第一学期）',
+        mcq: [
+          { q: '1. 1 mol 理想气体恒温膨胀，下列关系正确的是（　）', opts: ['A. ΔU > 0', 'B. ΔH = 0', 'C. Q < 0', 'D. W > 0'], ans: 1, exp: '恒温过程 ΔU = ΔH = 0；膨胀 W < 0，Q = −W > 0。' },
+          { q: '2. 物质的量相同的两种理想气体，温度相同，则它们的分子平均平动动能（　）', opts: ['A. 不同', 'B. 相同', 'C. 与压强有关', 'D. 无法判断'], ans: 1, exp: 'ε̄ = (3/2)kT 只取决于温度，与气体种类无关。' },
+          { q: '3. 下列过程中 ΔS = 0 的是（　）', opts: ['A. 理想气体恒温可逆膨胀', 'B. 理想气体绝热可逆压缩', 'C. 水结冰', 'D. 气体向真空膨胀'], ans: 1, exp: '绝热可逆过程 Q = 0 且可逆，ΔS = Q/T = 0；其余过程 ΔS 均不为零。' },
+          { q: '4. 恒温恒压、只作体积功时，判断过程自发的正确判据是（　）', opts: ['A. ΔA < 0', 'B. ΔG < 0', 'C. ΔS < 0', 'D. ΔU < 0'], ans: 1, exp: '恒温恒压只作体积功时用 ΔG ≤ 0 判据；ΔA ≤ 0 对应恒温恒容。' },
+          { q: '5. 卡诺制冷机工作在 300 K 与 250 K 两热源之间，其制冷系数为（　）', opts: ['A. 5', 'B. 6', 'C. 0.2', 'D. 1.2'], ans: 0, exp: 'ε = T2/(T1 − T2) = 250/(300 − 250) = 5。' },
+          { q: '6. 稀溶液中，亨利定律适用于（　）', opts: ['A. 溶剂', 'B. 溶质', 'C. 溶质和溶剂', 'D. 均不适用'], ans: 1, exp: '溶剂服从拉乌尔定律，溶质服从亨利定律。' },
+          { q: '7. 某反应 ΔrHmθ < 0，升高温度后其 Kθ（　）', opts: ['A. 增大', 'B. 减小', 'C. 不变', 'D. 无法确定'], ans: 1, exp: '放热反应 ΔH < 0，由范特霍夫方程 dlnKθ/dT < 0，升温 Kθ 减小。' },
+          { q: '8. 二级反应的半衰期与初始浓度的关系是（　）', opts: ['A. 成正比', 'B. 成反比', 'C. 无关', 'D. 与 c0² 成正比'], ans: 1, exp: '二级反应 t1/2 = 1/(kc0)，与初浓度成反比。' },
+          { q: '9. 某反应的速率常数 k 的单位为 s⁻¹，该反应级数为（　）', opts: ['A. 0', 'B. 1', 'C. 2', 'D. 3'], ans: 1, exp: 'n 级反应 k 单位为 (mol·dm⁻³)^(1−n)·s⁻¹；s⁻¹ 对应 n = 1。' },
+          { q: '10. 原电池反应 Zn + Cu²⁺ → Zn²⁺ + Cu 的 ΔrGmθ = −212 kJ·mol⁻¹，则其标准电动势 Eθ 约为（　）', opts: ['A. 1.10 V', 'B. 2.20 V', 'C. 0.55 V', 'D. 1.10 kV'], ans: 0, exp: 'Eθ = −ΔrGmθ/(zF) = 212×10³/(2×96485) ≈ 1.10 V。' }
+        ],
+        fill: [
+          { q: '1. 理想气体状态方程 pV = nRT 中，温度 T 必须用 ______ 温标。', ans: '热力学（开尔文）', exp: 'T 为热力学温度，单位 K。' },
+          { q: '2. 恒温恒容、只作体积功时，自发过程的判据是 ______。', ans: 'ΔA < 0', exp: 'ΔA ≤ 0，等号为平衡。' },
+          { q: '3. 水在 373 K、100 kPa 下可逆蒸发，其 ΔG = ______。', ans: '0', exp: '可逆相变处于平衡，ΔG = 0。' },
+          { q: '4. 理想气体恒温过程，ΔU = ______。', ans: '0', exp: '理想气体 U 只与 T 有关。' },
+          { q: '5. 1 mol 理想气体 300 K 恒温可逆膨胀至体积的 2 倍，ΔG = ______ J（ln2 = 0.693）。', ans: '−1.73×10³', exp: 'ΔG = nRT ln(p2/p1) = −nRT ln(V2/V1) = −8.314×300×0.693 ≈ −1.73×10³ J。' },
+          { q: '6. 相律 f = C − P + ______。', ans: '2', exp: '2 代表温度、压力两个强度变量。' },
+          { q: '7. 298 K 时能斯特方程 E = Eθ − (______/z)lgQ。', ans: '0.05916 V', exp: '2.303RT/F 在 298.15 K 时约为 0.05916 V。' },
+          { q: '8. 阿伦尼乌斯方程 k = ______。', ans: 'A·exp[−Ea/(RT)]', exp: 'A 为指前因子，Ea 为活化能。' },
+          { q: '9. 单组分系统两相平衡时，克拉佩龙方程为 dp/dT = ______。', ans: 'ΔHm/(TΔVm)', exp: '由两相化学势相等导出。' },
+          { q: '10. 一级反应积分式 ln(c0/c) = ______。', ans: 'kt', exp: '一级反应半衰期 t1/2 = ln2/k。' }
+        ],
+        tf: [
+          { q: '1. 恒压、只作体积功时 Qp = ΔH。', ans: true, exp: '这是焓的引入目的之一。' },
+          { q: '2. 熵是状态函数，所以任何不可逆过程的 ΔS 都大于零。', ans: false, exp: '孤立系统不可逆过程 ΔSiso > 0；非孤立系统本身的 ΔS 可正可负，需设计可逆路径计算。' },
+          { q: '3. 理想气体绝热可逆过程 ΔS = 0。', ans: true, exp: '绝热 Q = 0 且可逆，ΔS = Q/T = 0。' },
+          { q: '4. 标准平衡常数 Kθ 只与温度有关。', ans: true, exp: '压力、浓度、惰性气体只改变平衡位置。' },
+          { q: '5. 恒温恒压下向系统中加入惰性气体，化学平衡不移动。', ans: false, exp: '恒温恒压加惰性气体使体积增大、分压降低，平衡向气体计量数大的一侧移动。' },
+          { q: '6. 稀溶液中溶质服从拉乌尔定律。', ans: false, exp: '溶质服从亨利定律，溶剂才服从拉乌尔定律。' },
+          { q: '7. 零级反应的半衰期与初始浓度成正比。', ans: true, exp: 't1/2 = c0/(2k)。' },
+          { q: '8. 催化剂能降低活化能、加快反应速率，但不改变平衡常数。', ans: true, exp: '催化剂同等加快正逆反应，不改变 ΔrGmθ 与 Kθ。' },
+          { q: '9. 原电池的 ΔrGm = −zFE 适用于可逆电池。', ans: true, exp: '可逆电池中化学能全部转化为最大电功。' },
+          { q: '10. 熵增原理只适用于孤立系统。', ans: true, exp: '对非孤立系统需把环境一并计入 ΔSiso。' }
+        ],
+        short: [
+          { q: '1. 简述熵增原理，并说明用熵判据判断过程方向时应注意什么。', ans: '内容：孤立系统的熵永不减少，ΔSiso ≥ 0：可逆过程取等号，不可逆过程取大于号，平衡时熵最大。\n注意：熵判据只能用于孤立系统（或把系统与环境合并为隔离系统计算 ΔSiso = ΔS系 + ΔS环）；对非孤立系统，系统本身的 ΔS 可正可负，不能直接用 ΔS系 判方向。' },
+          { q: '2. 为什么要引入吉布斯函数？其判据的适用条件是什么？', ans: '原因：化学与化工过程多在恒温恒压下进行，用熵判据需要同时计算环境熵变，不方便；引入 G = H − TS 后，可直接仅用系统自身性质 dG ≤ 0 判方向。\n条件：恒温恒压、封闭系统、只作体积功（无非体积功）；自发过程 dG < 0，平衡 dG = 0。' },
+          { q: '3. 写出基尔霍夫定律，并说明其适用条件。', ans: '公式：ΔrHmθ(T2) = ΔrHmθ(T1) + ∫(T1→T2) ΔrCp,m dT，其中 ΔrCp,m = ΣνB·Cp,m(B)。\n适用条件：T1 到 T2 之间各物质不发生相变；若热容为温度函数，可代入 Cp,m = a + bT + cT² 逐项积分。' },
+          { q: '4. 写出能斯特方程，说明各项含义及用途。', ans: '公式：E = Eθ − (RT/zF)lnQ；298.15 K 时为 E = Eθ − (0.05916 V/z)lgQ。\n含义：E 为任意组成电动势，Eθ 为标准电动势，z 为转移电子数，Q 为反应商。\n用途：由组成求电动势；令 E = 0、Q = Kθ 得 Eθ = (RT/zF)lnKθ 换算平衡常数；也可测离子浓度、pH。' }
+        ],
+        calc: [
+          {
+            q: '1. 1 mol 理想气体在 300 K 下从 100 kPa 恒温可逆压缩到 1000 kPa。求：（1）ΔS；（2）ΔG；（3）W；（4）Q。',
+            steps: [
+              '（1）ΔS = nR ln(V₂/V₁) = −nR ln(p₂/p₁) = −1 × 8.314 × ln10 ≈ −19.1 J·K⁻¹',
+              '（2）ΔG = nRT ln(p₂/p₁) = 1 × 8.314 × 300 × 2.303 ≈ +5.74 × 10³ J（也可用 ΔG = ΔH − TΔS 校验）',
+              '（3）W = nRT ln(p₂/p₁) ≈ +5.74 × 10³ J（压缩，环境对系统做功为正）',
+              '（4）理想气体恒温 ΔU = 0，Q = ΔU − W ≈ −5.74 × 10³ J（系统放热）'
+            ]
+          },
+          {
+            q: '2. 某反应 ΔrHmθ = 80.0 kJ·mol⁻¹，在 300 K 时 Kθ = 1.00×10⁻³。设 ΔrHmθ 不随温度变化，求：（1）范特霍夫积分式；（2）400 K 时的 Kθ。',
+            steps: [
+              '（1）范特霍夫积分式：ln(K₂θ/K₁θ) = −(ΔrHmθ/R)(1/T₂ − 1/T₁)',
+              '（2）代入数值：ln(K₂/K₁) = −(80.0×10³ / 8.314) × (1/400 − 1/300) = −9622 × (−8.333×10⁻⁴) ≈ 8.02',
+              '解得：K₂θ = K₁θ × e^8.02 = 1.00×10⁻³ × 3.03×10³ ≈ 3.03（吸热反应升温，Kθ 增大）'
+            ]
+          },
+          {
+            q: '3. 某一级反应在 300 K 时 k = 2.0×10⁻³ s⁻¹，活化能 Ea = 80.0 kJ·mol⁻¹。求：（1）300 K 半衰期；（2）600 s 后剩余百分数；（3）310 K 时的速率常数。',
+            steps: [
+              '（1）一级半衰期：t₁/₂ = ln2 / k = 0.693 / (2.0×10⁻³) ≈ 3.47 × 10² s（347 s）',
+              '（2）剩余百分数：c/c₀ = exp(−kt) = exp(−2.0×10⁻³ × 600) = exp(−1.2) ≈ 0.301，即剩余约 30.1%',
+              '（3）阿伦尼乌斯两点式：ln(k₂/k₁) = (Ea/R)(1/T₁ − 1/T₂) = (80.0×10³/8.314)(1/300 − 1/310) ≈ 1.035',
+              '解得：k₂ = 2.0×10⁻³ × e^1.035 = 2.0×10⁻³ × 2.81 ≈ 5.6 × 10⁻³ s⁻¹'
+            ]
+          }
+        ]
+      },
+      {
+        id: 'exam3', title: '模拟卷 3（2025—2026学年第一学期）',
+        mcq: [
+          { q: '1. 理想气体在恒温过程中（　）', opts: ['A. ΔU = 0', 'B. Q = 0', 'C. W = 0', 'D. ΔH > 0'], ans: 0, exp: '理想气体 U 只与温度有关，恒温 ΔU = 0（同样 ΔH = 0）；Q、W 一般不为零。' },
+          { q: '2. 下列关系中正确的是（　）', opts: ['A. 恒压只作体积功时 Qp = ΔH', 'B. 恒容时 QV = ΔH', 'C. 本课程约定 ΔU = Q − W', 'D. H = U − pV'], ans: 0, exp: '本课程 W 为环境对系统做功，ΔU = Q + W；QV = ΔU；H = U + pV。' },
+          { q: '3. 孤立系统发生不可逆过程，则（　）', opts: ['A. ΔS > 0', 'B. ΔS = 0', 'C. ΔS < 0', 'D. 无法确定'], ans: 0, exp: '熵增原理：孤立系统不可逆过程 ΔS > 0。' },
+          { q: '4. 恒温恒压下（只作体积功），一个过程 ΔG < 0，说明（　）', opts: ['A. 过程自发', 'B. 过程处于平衡', 'C. 过程不能进行', 'D. 无法判断'], ans: 0, exp: '恒温恒压只作体积功时 ΔG < 0 表示自发，ΔG = 0 平衡。' },
+          { q: '5. 理想溶液中任一组分都服从（　）', opts: ['A. 亨利定律', 'B. 拉乌尔定律', 'C. 均不服从', 'D. 理想气体状态方程'], ans: 1, exp: '理想溶液在全浓度范围内各组分都服从拉乌尔定律。' },
+          { q: '6. 某反应 ΔrHmθ > 0，升高温度后其 Kθ（　）', opts: ['A. 增大', 'B. 减小', 'C. 不变', 'D. 无法确定'], ans: 0, exp: '吸热反应 ΔH > 0，dlnKθ/dT > 0，升温 Kθ 增大。' },
+          { q: '7. 相律 f = C − P + 2 中，C 表示（　）', opts: ['A. 相数', 'B. 独立组分数', 'C. 温度', 'D. 自由度'], ans: 1, exp: 'C 为独立组分数，P 为相数，f 为自由度。' },
+          { q: '8. 原电池中电池反应的 ΔrGm 与电动势 E 的关系为（　）', opts: ['A. ΔrGm = zFE', 'B. ΔrGm = −zFE', 'C. ΔrGm = zF/E', 'D. ΔrGm = −zF/E'], ans: 1, exp: '可逆电池中化学能转化为电功，ΔrGm = −zFE。' },
+          { q: '9. 零级反应 c0 − c = kt，其半衰期（　）', opts: ['A. 与 c0 无关', 'B. 与 c0 成正比', 'C. 与 c0 成反比', 'D. 与 k 无关'], ans: 1, exp: 't1/2 = c0/(2k)，与初浓度成正比、与 k 成反比。' },
+          { q: '10. 温度升高时，速率常数 k 增大最显著的是（　）', opts: ['A. 活化能大的反应', 'B. 活化能小的反应', 'C. Ea = 0 的反应', 'D. 与 Ea 无关'], ans: 0, exp: '由 ln(k2/k1) = (Ea/R)(1/T1 − 1/T2)，Ea 越大，同样温升下 k 相对增幅越大。' }
+        ],
+        fill: [
+          { q: '1. 理想气体状态方程 pV = nRT 中，若 p 用 Pa、V 用 m³，则 R = ______ J·mol⁻¹·K⁻¹。', ans: '8.314', exp: 'R = 8.314 J·mol⁻¹·K⁻¹。' },
+          { q: '2. 恒容、只作体积功时，QV = ______。', ans: 'ΔU', exp: '恒容时 W = 0，故 Q = ΔU。' },
+          { q: '3. 克劳修斯–克拉佩龙方程为 dlnp/dT = ______。', ans: 'ΔHm/(RT²)', exp: '适用于蒸气为理想气体、凝聚相体积忽略的液–气或固–气平衡。' },
+          { q: '4. 化学势的定义式为 μB = ______。', ans: '(∂G/∂nB)T,p,nC≠B', exp: '偏摩尔吉布斯函数。' },
+          { q: '5. 标准平衡常数 Kθ = ______（用分压表示）。', ans: '∏(pB/pθ)^νB', exp: '纯固体、纯液体活度取 1 不写入。' },
+          { q: '6. 原电池在恒温恒压下的 ΔrGm = ______。', ans: '−zFE', exp: 'z 为转移电子数，F 为法拉第常数。' },
+          { q: '7. 阿伦尼乌斯方程为 ln k = ______。', ans: 'ln A − Ea/(RT)', exp: '作 lnk–1/T 图，斜率为 −Ea/R。' },
+          { q: '8. 1 mol 理想气体 300 K 恒温可逆膨胀至体积的 2 倍，Q = ______ J（ln2 = 0.693）。', ans: '1.73×10³', exp: 'Q = −W = nRT ln2 = 8.314×300×0.693 ≈ 1.73×10³ J。' },
+          { q: '9. 反应进度 ξ 的单位是 ______。', ans: 'mol', exp: 'ξ 是以 mol 为单位的反应进度。' },
+          { q: '10. 298 K 时能斯特方程为 E = Eθ − (______/z)lgQ。', ans: '0.05916 V', exp: '2.303RT/F ≈ 0.05916 V。' }
+        ],
+        tf: [
+          { q: '1. 焓是状态函数，其变化值只与始末态有关。', ans: true, exp: 'H = U + pV，由状态函数构成。' },
+          { q: '2. 理想气体向真空自由膨胀，W = 0、Q = 0、ΔS = 0。', ans: false, exp: 'W、Q、ΔU 为零，但体积增大，ΔS = nR ln(V2/V1) > 0。' },
+          { q: '3. 熵增原理只适用于孤立系统。', ans: true, exp: '非孤立系统要把环境一并计入。' },
+          { q: '4. 吉布斯函数判据适用于恒温恒压、只作体积功的系统。', ans: true, exp: 'dG ≤ 0，等号对应平衡。' },
+          { q: '5. 稀溶液中溶质服从拉乌尔定律，溶剂服从亨利定律。', ans: false, exp: '正好相反：溶剂服从拉乌尔定律，溶质服从亨利定律。' },
+          { q: '6. 温度升高，放热反应的 Kθ 增大。', ans: false, exp: '放热反应 ΔH < 0，升温 Kθ 减小。' },
+          { q: '7. 一级反应半衰期与初始浓度成正比。', ans: false, exp: '一级半衰期与初浓度无关。' },
+          { q: '8. 催化剂能改变 ΔrGmθ，因而改变标准平衡常数。', ans: false, exp: '催化剂不改变 ΔrGmθ 与 Kθ，只降低活化能、加快达到平衡。' },
+          { q: '9. 原电池的电动势与电池反应方程式的写法无关。', ans: true, exp: 'E 是强度性质；方程式写法改变时，ΔrGm 与 z 同比例改变，E 不变。' },
+          { q: '10. 相律 f = C − P + 2 中的 2 代表温度和压力两个强度变量。', ans: true, exp: '恒压时扣 1，得 f* = C − P + 1。' }
+        ],
+        short: [
+          { q: '1. 简述偏摩尔量的定义及其物理意义。', ans: '定义：在恒温恒压及其他组分物质的量不变的条件下，系统某广度性质 Z 对组分 B 物质的量的偏导数，ZB = (∂Z/∂nB)T,p,nC≠B。\n物理意义：给定组成下加入 dnB 引起的 Z 改变量，即“当前组成”下每摩尔 B 对总量的贡献，随浓度而变。满足 Z = ΣnB·ZB 及 ΣnB·dZB = 0。' },
+          { q: '2. 什么是标准态？理想气体、理想溶液组分、稀溶液溶质的标准态分别是什么？', ans: '定义：规定化学势零点参照的状态，只与温度和所选标度有关。\n① 理想气体：温度 T、压力 pθ = 100 kPa 下的纯理想气体；\n② 理想溶液组分：同温同压下的纯液体 B；\n③ 稀溶液溶质（亨利标度）：按亨利定律外推到 xB = 1（或 mB/mθ = 1、cB/cθ = 1）的假想纯溶质。' },
+          { q: '3. 写出化学反应的等温方程，说明 Kθ 的意义及影响化学平衡的因素。', ans: '等温方程：ΔrGm = ΔrGmθ + RT lnQp。\nKθ 意义：ΔrGmθ = −RT lnKθ，只与温度有关，反映反应进行限度，Kθ > 1 平衡偏产物。\n影响因素：温度改变 Kθ（范特霍夫）；压力、浓度、惰气不改 Kθ 只改平衡位置；加压向气体计量数小侧移；恒容加惰气不动，恒压加惰气向气体计量数大侧移。' },
+          { q: '4. 写出阿伦尼乌斯方程，说明活化能的物理意义及温度对反应速率的影响。', ans: '方程：k = A·exp[−Ea/(RT)]，lnk = lnA − Ea/(RT)。\n物理意义：Ea 为反应分子发生反应必须越过的最小能量（能量门槛），Ea 越大反应越难进行、速率对温度越敏感。\n温度影响：升温 k 增大；作 lnk–1/T 直线斜率 −Ea/R；两点式 ln(k2/k1) = (Ea/R)(1/T1 − 1/T2)。' }
+        ],
+        calc: [
+          {
+            q: '1. 298 K 时原电池 Zn|Zn²⁺(c₁)‖Cu²⁺(c₂)|Cu 的标准电动势 Eθ = 1.10 V。若 c(Zn²⁺) = 0.01 mol·dm⁻³、c(Cu²⁺) = 0.10 mol·dm⁻³，z = 2。求：（1）ΔrGmθ；（2）Kθ；（3）电动势 E。',
+            steps: [
+              '（1）ΔrGmθ = −zFEθ = −2 × 96485 × 1.10 ≈ −2.12 × 10⁵ J·mol⁻¹ ≈ −212 kJ·mol⁻¹',
+              '（2）lnKθ = zFEθ/(RT) = 2×96485×1.10 / (8.314×298.15) ≈ 85.6，Kθ ≈ 1.6 × 10³⁷（反应几乎进行完全）',
+              '（3）Q = c(Zn²⁺)/c(Cu²⁺) = 0.01 / 0.10 = 0.1；E = Eθ − (0.05916/z)lgQ = 1.10 − (0.05916/2)×lg0.1 = 1.10 + 0.0296 ≈ 1.13 V'
+            ]
+          },
+          {
+            q: '2. 由 CaCO₃(s) ⇌ CaO(s) + CO₂(g) 构成的系统在平衡时三种物质共存。求：（1）S, R, R′ 和 C；（2）相数 P 及自由度 f；（3）恒压条件自由度 f*。',
+            steps: [
+              '（1）S = 3（CaCO₃、CaO、CO₂）；平衡存在 1 个独立反应，R = 1；无同相独立浓度限制条件，R′ = 0；故 C = S − R − R′ = 3 − 1 − 0 = 2',
+              '（2）相数 P = 3（2 个独立固相 + 1 个气相）；f = C − P + 2 = 2 − 3 + 2 = 1',
+              '（3）恒压时固定压力：f* = C − P + 1 = 2 − 3 + 1 = 0（说明：温度一定则分解压唯一确定）'
+            ]
+          },
+          {
+            q: '3. 反应 A(g) + B(g) → C(g)，298 K 时 ΔrHmθ = −100 kJ·mol⁻¹，ΔrGmθ = −80 kJ·mol⁻¹。求：（1）298 K 时 ΔrSmθ；（2）500 K 时 ΔrGmθ；（3）500 K 时 Kθ。',
+            steps: [
+              '（1）ΔrSmθ = (ΔrHmθ − ΔrGmθ)/T = (−100×10³ + 80×10³) / 298 ≈ −67.1 J·mol⁻¹·K⁻¹',
+              '（2）ΔrGmθ(500 K) = ΔrHmθ − 500×ΔrSmθ = −100×10³ − 500×(−67.1) = −6.65 × 10⁴ J·mol⁻¹（−66.5 kJ·mol⁻¹）',
+              '（3）lnKθ = −ΔrGmθ/(RT) = 6.65×10⁴ / (8.314×500) ≈ 16.0，Kθ = e^16.0 ≈ 8.9 × 10⁶'
+            ]
+          }
+        ]
+      }
+    ];
+
+    // ===================== PERSISTENT STATE =====================
+    const STORAGE_KEY = 'gzu_pchem_10h_v1';
+    let state = {
+      tasks: {},        // taskId: true
+      fcStatus: {},     // cardId: 'known' | 'review'
+      examAnswers: {},  // e.g. 'exam1_mcq_0': 3, 'exam1_tf_0': true, 'exam1_fill_0': 'ok'|'wrong', 'exam1_short_0': 5, 'exam1_calc_0': 10
+      mistakes: {}      // key: { type, title, q, ans, exp }
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) state = Object.assign(state, JSON.parse(raw));
+      } catch (e) {}
+    }
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      updateDashboard();
+    }
+
+    // ===================== TIMER =====================
+    let timerSeconds = 25 * 60;
+    let timerRunning = false;
+    let timerHandle = null;
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+    function setTimerPreset(mins) {
+      stopTimer();
+      timerSeconds = Number(mins) * 60;
+      document.getElementById('timerDisplay').textContent = formatTime(timerSeconds);
+    }
+    function toggleTimer() {
+      if (timerRunning) { stopTimer(); return; }
+      timerRunning = true;
+      document.getElementById('timerToggle').textContent = '暂停';
+      timerHandle = setInterval(() => {
+        if (timerSeconds > 0) {
+          timerSeconds--;
+          document.getElementById('timerDisplay').textContent = formatTime(timerSeconds);
+        } else {
+          stopTimer();
+          document.getElementById('timerDisplay').textContent = '完成!';
+        }
+      }, 1000);
+    }
+    function stopTimer() {
+      timerRunning = false;
+      clearInterval(timerHandle);
+      document.getElementById('timerToggle').textContent = '开始';
+    }
+    function resetTimer() {
+      setTimerPreset(document.getElementById('timerPreset').value);
+    }
+
+    // ===================== TABS =====================
+    let currentTab = 'roadmap';
+    function switchTab(tab) {
+      currentTab = tab;
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById('panel-' + tab).classList.remove('hidden');
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.className = active
+          ? 'nav-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] transition'
+          : 'nav-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)] hover:bg-[var(--secondary)] transition';
+      });
+      if (tab === 'mistakes') renderMistakes();
+    }
+
+    // ===================== ROADMAP =====================
+    function renderRoadmap() {
+      const el = document.getElementById('roadmapList');
+      el.innerHTML = ROADMAP_STAGES.map(st => {
+        const doneCount = st.tasks.filter(t => state.tasks[t.id]).length;
+        const pct = Math.round((doneCount / st.tasks.length) * 100);
+        return `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between space-y-3">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <span class="text-xs font-mono font-bold px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--foreground)]">${st.time} · ${st.duration}</span>
+                <span class="text-xs px-2 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">${st.tag}</span>
+              </div>
+              <h3 class="text-sm font-bold text-[var(--foreground)]">${st.title}</h3>
+              <p class="text-xs text-[var(--muted-foreground)] bg-[var(--content)] border border-[var(--card-border)] rounded-lg px-2.5 py-1.5">💡 ${st.tip}</p>
+              <div class="space-y-1.5 pt-1">
+                ${st.tasks.map(t => `
+                  <label class="flex items-start gap-2 text-xs cursor-pointer group">
+                    <input type="checkbox" ${state.tasks[t.id] ? 'checked' : ''} onchange="toggleTask('${t.id}')" class="mt-0.5 accent-[var(--primary)]" />
+                    <span class="${state.tasks[t.id] ? 'line-through text-[var(--muted-foreground)]' : 'text-[var(--foreground)]'} leading-relaxed">${t.text}</span>
+                  </label>
+                `).join('')}
+              </div>
+            </div>
+            <div class="pt-2 border-t border-[var(--card-border)] flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 flex-1">
+                <div class="flex-1 h-1.5 rounded-full bg-[var(--secondary)] overflow-hidden">
+                  <div class="h-full transition-all" style="width:${pct}%; background:${st.color}"></div>
+                </div>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">${doneCount}/${st.tasks.length}</span>
+              </div>
+              <button onclick="switchTab('${st.targetTab}')" class="text-xs font-medium text-[var(--link)] hover:underline">去学习 →</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+    function toggleTask(id) {
+      state.tasks[id] = !state.tasks[id];
+      saveState();
+      renderRoadmap();
+    }
+
+    // ===================== FORMULAS =====================
+    function initFormulaFilters() {
+      const sel = document.getElementById('formulaChapterFilter');
+      FORMULA_CHAPTERS.forEach(c => {
+        const opt = document.createElement('option');
+        opt.value = c.id; opt.textContent = c.name;
+        sel.appendChild(opt);
+      });
+      document.getElementById('pitfallsList').innerHTML = PITFALLS.map((p, i) => `
+        <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] leading-relaxed">
+          <span class="font-mono font-bold text-[var(--error)] mr-1">${i + 1}.</span>${p}
+        </div>
+      `).join('');
+      document.getElementById('templatesList').innerHTML = TEMPLATES.map(t => `
+        <div class="p-2.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] leading-relaxed">
+          <div class="font-semibold text-[var(--foreground)]">${t.title}</div>
+          <div class="text-[var(--muted-foreground)] mt-0.5">${t.steps}</div>
+        </div>
+      `).join('');
+    }
+
+    function renderFormulas() {
+      const q = (document.getElementById('formulaSearch').value || '').trim().toLowerCase();
+      const ch = document.getElementById('formulaChapterFilter').value;
+      const mask = document.getElementById('maskFormulaToggle').checked;
+      const container = document.getElementById('formulaContainer');
+
+      const filtered = FORMULA_CHAPTERS.filter(c => ch === 'all' || c.id === ch).map(c => {
+        const items = c.items.filter(it => !q || (it.name + it.formula + it.note + c.name).toLowerCase().includes(q));
+        return { ...c, items };
+      }).filter(c => c.items.length > 0);
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 text-center text-xs text-[var(--muted-foreground)]">未找到匹配“${q}”的公式</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(c => `
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl overflow-hidden">
+          <div class="px-4 py-2.5 bg-[var(--content)] border-b border-[var(--card-border)] flex items-center justify-between">
+            <h3 class="text-sm font-bold text-[var(--foreground)]">${c.name}</h3>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--secondary)] text-[var(--secondary-foreground)]">${c.badge} · ${c.items.length} 条</span>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-xs border-collapse">
+              <thead>
+                <tr class="border-b border-[var(--card-border)] text-[var(--muted-foreground)] text-left">
+                  <th class="py-2 px-3.5 w-36 sm:w-44 font-semibold">名称</th>
+                  <th class="py-2 px-3.5 font-semibold">核心公式 ${mask ? '（点击揭晓）' : ''}</th>
+                  <th class="py-2 px-3.5 font-semibold">条件与考法说明</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[var(--card-border)]">
+                ${c.items.map(it => `
+                  <tr class="hover:bg-[var(--content)]/60">
+                    <td class="py-2.5 px-3.5 font-semibold text-[var(--foreground)] align-top">${it.name}</td>
+                    <td class="py-2.5 px-3.5 align-top">
+                      <span onclick="this.classList.toggle('revealed')" class="formula-tex text-sm font-semibold text-[var(--primary)] inline-block ${mask ? 'mask-blur' : ''}">${it.formula}</span>
+                    </td>
+                    <td class="py-2.5 px-3.5 text-[var(--muted-foreground)] align-top leading-relaxed">${it.note}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // ===================== FLASHCARDS =====================
+    let fcDeck = [...FLASHCARDS];
+    let fcIndex = 0;
+    let fcFlipped = false;
+    let fcMode = 'card';
+
+    function initFlashcards() {
+      const sel = document.getElementById('fcChapter');
+      const chapters = [...new Set(FLASHCARDS.map(c => c.ch))];
+      chapters.forEach(ch => {
+        const opt = document.createElement('option');
+        opt.value = ch; opt.textContent = ch;
+        sel.appendChild(opt);
+      });
+      filterFlashcards();
+    }
+
+    function filterFlashcards() {
+      const ch = document.getElementById('fcChapter').value;
+      const st = document.getElementById('fcStatus').value;
+      fcDeck = FLASHCARDS.filter(c => {
+        const matchCh = ch === 'all' || c.ch === ch;
+        const cur = state.fcStatus[c.id] || 'unseen';
+        const matchSt = st === 'all' || cur === st;
+        return matchCh && matchSt;
+      });
+      fcIndex = 0;
+      fcFlipped = false;
+      renderFc();
+    }
+
+    function shuffleFlashcards() {
+      for (let i = fcDeck.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [fcDeck[i], fcDeck[j]] = [fcDeck[j], fcDeck[i]];
+      }
+      fcIndex = 0; fcFlipped = false;
+      renderFc();
+    }
+
+    function setFcMode(mode) {
+      fcMode = mode;
+      document.getElementById('fcCardView').classList.toggle('hidden', mode !== 'card');
+      document.getElementById('fcListView').classList.toggle('hidden', mode !== 'list');
+      document.getElementById('fcModeCardBtn').className = mode === 'card'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]'
+        : 'px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]';
+      document.getElementById('fcModeListBtn').className = mode === 'list'
+        ? 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]'
+        : 'px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)]';
+      renderFc();
+    }
+
+    function renderFc() {
+      if (fcMode === 'list') { renderFcList(); return; }
+      const termEl = document.getElementById('fcTerm');
+      const ansEl = document.getElementById('fcAnswerWrap');
+      const hintEl = document.getElementById('fcHint');
+      const metaEl = document.getElementById('fcMeta');
+      const tagEl = document.getElementById('fcStatusTag');
+
+      if (!fcDeck.length) {
+        metaEl.textContent = '0 / 0';
+        termEl.textContent = '当前筛选条件下没有卡片 🎉';
+        ansEl.classList.add('hidden');
+        hintEl.textContent = '试试切换上方状态或章节筛选';
+        tagEl.textContent = '-';
+        return;
+      }
+
+      const card = fcDeck[fcIndex];
+      const st = state.fcStatus[card.id] || 'unseen';
+      metaEl.textContent = `${card.ch} · 第 ${fcIndex + 1} / ${fcDeck.length} 条（编号 #${card.id}）`;
+      termEl.textContent = card.term;
+      ansEl.textContent = card.def;
+      ansEl.classList.toggle('hidden', !fcFlipped);
+      hintEl.classList.toggle('hidden', fcFlipped);
+      tagEl.textContent = st === 'known' ? '✓ 已掌握' : (st === 'review' ? '⚠ 需复习' : '未学习');
+    }
+
+    function flipCurrentCard() {
+      if (!fcDeck.length) return;
+      fcFlipped = !fcFlipped;
+      renderFc();
+    }
+    function stepCard(delta) {
+      if (!fcDeck.length) return;
+      fcIndex = (fcIndex + delta + fcDeck.length) % fcDeck.length;
+      fcFlipped = false;
+      renderFc();
+    }
+    function markCard(status) {
+      if (!fcDeck.length) return;
+      const card = fcDeck[fcIndex];
+      state.fcStatus[card.id] = status;
+      const mKey = 'fc_' + card.id;
+      if (status === 'review') {
+        state.mistakes[mKey] = { type: '名词解释', title: `${card.ch} · ${card.term}`, q: `名词解释：${card.term}`, ans: card.def, exp: '来自 50 条高频名词解释，答题记得写“定义 + 限定条件”。' };
+      } else {
+        delete state.mistakes[mKey];
+      }
+      saveState();
+      stepCard(1);
+    }
+
+    function renderFcList() {
+      const mask = document.getElementById('fcListMask').checked;
+      const box = document.getElementById('fcListContainer');
+      box.innerHTML = fcDeck.map(c => {
+        const st = state.fcStatus[c.id] || 'unseen';
+        return `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-3.5 space-y-1.5">
+            <div class="flex items-center justify-between gap-2">
+              <div class="font-bold text-xs text-[var(--foreground)]"><span class="text-[var(--muted-foreground)] font-mono mr-1">#${c.id}</span>${c.term}</div>
+              <div class="flex items-center gap-1">
+                <button onclick="quickMarkFc(${c.id},'review')" class="px-1.5 py-0.5 rounded text-xs ${st==='review'?'bg-[var(--warning)] text-[var(--primary-foreground)]':'bg-[var(--secondary)] text-[var(--muted-foreground)]'}">模糊</button>
+                <button onclick="quickMarkFc(${c.id},'known')" class="px-1.5 py-0.5 rounded text-xs ${st==='known'?'bg-[var(--success)] text-[var(--primary-foreground)]':'bg-[var(--secondary)] text-[var(--muted-foreground)]'}">已会</button>
+              </div>
+            </div>
+            <div onclick="this.classList.toggle('revealed')" class="text-xs text-[var(--muted-foreground)] leading-relaxed ${mask ? 'mask-blur' : ''}">${c.def}</div>
+          </div>
+        `;
+      }).join('');
+    }
+    function quickMarkFc(id, status) {
+      const card = FLASHCARDS.find(x => x.id === id);
+      state.fcStatus[id] = status;
+      const mKey = 'fc_' + id;
+      if (status === 'review' && card) {
+        state.mistakes[mKey] = { type: '名词解释', title: `${card.ch} · ${card.term}`, q: `名词解释：${card.term}`, ans: card.def, exp: '来自 50 条高频名词解释。' };
+      } else {
+        delete state.mistakes[mKey];
+      }
+      saveState();
+      renderFcList();
+    }
+
+    // ===================== EXAMS =====================
+    let currentExamIdx = 0;
+
+    function selectExam(idx) {
+      currentExamIdx = idx;
+      for (let i = 0; i < 3; i++) {
+        const btn = document.getElementById('examTab' + i);
+        btn.className = i === idx
+          ? 'exam-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'exam-tab px-3 py-1.5 rounded-lg text-xs font-medium bg-[var(--secondary)] text-[var(--secondary-foreground)] hover:opacity-80';
+      }
+      renderExam();
+    }
+
+    function calcExamScore(ex) {
+      let score = 0;
+      ex.mcq.forEach((item, i) => {
+        if (state.examAnswers[`${ex.id}_mcq_${i}`] === item.ans) score += 2;
+      });
+      ex.fill.forEach((item, i) => {
+        if (state.examAnswers[`${ex.id}_fill_${i}`] === 'ok') score += 2;
+      });
+      ex.tf.forEach((item, i) => {
+        if (state.examAnswers[`${ex.id}_tf_${i}`] === item.ans) score += 1;
+      });
+      ex.short.forEach((item, i) => {
+        score += Number(state.examAnswers[`${ex.id}_short_${i}`] || 0);
+      });
+      ex.calc.forEach((item, i) => {
+        score += Number(state.examAnswers[`${ex.id}_calc_${i}`] || 0);
+      });
+      return score;
+    }
+
+    function renderExam() {
+      const ex = EXAMS[currentExamIdx];
+      document.getElementById('examScoreNow').textContent = calcExamScore(ex);
+      const wrap = document.getElementById('examContent');
+
+      // 1. MCQ
+      const mcqHtml = `
+        <div id="sec-mcq" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold border-b border-[var(--card-border)] pb-2">一、选择题（10 小题，每题 2 分，共 20 分 · 点击选项即时判分）</h3>
+          <div class="space-y-3">
+            ${ex.mcq.map((m, i) => {
+              const key = `${ex.id}_mcq_${i}`;
+              const chosen = state.examAnswers[key];
+              const answered = chosen !== undefined;
+              return `
+                <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-2 text-xs">
+                  <div class="font-semibold text-[var(--foreground)]">${m.q}</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                    ${m.opts.map((o, oi) => {
+                      let cls = 'bg-[var(--card)] border-[var(--border)] text-[var(--foreground)] hover:border-[var(--primary)]';
+                      if (answered) {
+                        if (oi === m.ans) cls = 'bg-[var(--success)]/15 border-[var(--success)] text-[var(--success)] font-semibold';
+                        else if (oi === chosen) cls = 'bg-[var(--error)]/15 border-[var(--error)] text-[var(--error)] font-semibold';
+                      }
+                      return `<button onclick="answerMcq('${ex.id}',${i},${oi})" class="text-left px-2.5 py-1.5 rounded-lg border transition ${cls}">${o}</button>`;
+                    }).join('')}
+                  </div>
+                  ${answered ? `<div class="pt-1 text-[var(--muted-foreground)] leading-relaxed"><b class="${chosen===m.ans?'text-[var(--success)]':'text-[var(--error)]'}">${chosen===m.ans?'✓ 回答正确':'✗ 答错了（已加入错题本）'}</b> · 解析：${m.exp}</div>` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      // 2. Fill
+      const fillHtml = `
+        <div id="sec-fill" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold border-b border-[var(--card-border)] pb-2">二、填空题（10 空，每空 2 分，共 20 分 · 先想答案，再点击揭晓自评）</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            ${ex.fill.map((f, i) => {
+              const key = `${ex.id}_fill_${i}`;
+              const st = state.examAnswers[key];
+              return `
+                <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-2 text-xs">
+                  <div class="font-medium text-[var(--foreground)]">${f.q}</div>
+                  <details ${st ? 'open' : ''} class="text-xs">
+                    <summary class="cursor-pointer text-[var(--link)] font-medium select-none">查看标准答案与代入过程</summary>
+                    <div class="mt-1.5 p-2 rounded bg-[var(--card)] border border-[var(--card-border)] space-y-1">
+                      <div>答案：<b class="text-[var(--primary)] font-mono">${f.ans}</b></div>
+                      <div class="text-[var(--muted-foreground)]">${f.exp}</div>
+                      <div class="flex items-center gap-1.5 pt-1">
+                        <span class="text-[var(--muted-foreground)]">自评：</span>
+                        <button onclick="gradeFill('${ex.id}',${i},'ok')" class="px-2 py-0.5 rounded ${st==='ok'?'bg-[var(--success)] text-[var(--primary-foreground)]':'bg-[var(--secondary)] text-[var(--foreground)]'}">✓ 会做 (+2)</button>
+                        <button onclick="gradeFill('${ex.id}',${i},'wrong')" class="px-2 py-0.5 rounded ${st==='wrong'?'bg-[var(--error)] text-[var(--primary-foreground)]':'bg-[var(--secondary)] text-[var(--foreground)]'}">✗ 进错题本</button>
+                      </div>
+                    </div>
+                  </details>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      // 3. True / False
+      const tfHtml = `
+        <div id="sec-tf" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold border-b border-[var(--card-border)] pb-2">三、判断题（10 题，每题 1 分，共 10 分 · 专治概念偷换）</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            ${ex.tf.map((t, i) => {
+              const key = `${ex.id}_tf_${i}`;
+              const chosen = state.examAnswers[key];
+              const answered = chosen !== undefined;
+              return `
+                <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-2 text-xs">
+                  <div class="flex items-start justify-between gap-2">
+                    <span class="font-medium text-[var(--foreground)] leading-relaxed">${t.q}</span>
+                    <div class="flex items-center gap-1 shrink-0">
+                      <button onclick="answerTf('${ex.id}',${i},true)" class="px-2.5 py-1 rounded border font-bold ${answered && t.ans===true ? 'bg-[var(--success)]/15 border-[var(--success)] text-[var(--success)]' : (answered && chosen===true ? 'bg-[var(--error)]/15 border-[var(--error)] text-[var(--error)]' : 'bg-[var(--card)] border-[var(--border)]')}">√</button>
+                      <button onclick="answerTf('${ex.id}',${i},false)" class="px-2.5 py-1 rounded border font-bold ${answered && t.ans===false ? 'bg-[var(--success)]/15 border-[var(--success)] text-[var(--success)]' : (answered && chosen===false ? 'bg-[var(--error)]/15 border-[var(--error)] text-[var(--error)]' : 'bg-[var(--card)] border-[var(--border)]')}">×</button>
+                    </div>
+                  </div>
+                  ${answered ? `<div class="text-[var(--muted-foreground)]"><b class="${chosen===t.ans?'text-[var(--success)]':'text-[var(--error)]'}">${chosen===t.ans?'✓ 正确':'✗ 错误（已入错题本）'}</b> · ${t.exp}</div>` : ''}
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      // 4. Short Answer
+      const shortHtml = `
+        <div id="sec-short" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold border-b border-[var(--card-border)] pb-2">四、简答题（4 小题，每题 5 分，共 20 分 · 按要点给分）</h3>
+          <div class="space-y-2.5">
+            ${ex.short.map((s, i) => {
+              const key = `${ex.id}_short_${i}`;
+              const sc = state.examAnswers[key];
+              return `
+                <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-2 text-xs">
+                  <div class="font-semibold text-[var(--foreground)]">${s.q}</div>
+                  <details class="exam-detail">
+                    <summary class="cursor-pointer text-[var(--link)] font-medium select-none">展开标准参考要点</summary>
+                    <div class="mt-2 p-2.5 rounded bg-[var(--card)] border border-[var(--card-border)] whitespace-pre-line leading-relaxed text-[var(--foreground)]">${s.ans}</div>
+                    <div class="flex items-center gap-1.5 mt-2">
+                      <span class="text-[var(--muted-foreground)]">自评得分：</span>
+                      ${[0, 3, 5].map(v => `<button onclick="gradeSubj('${key}',${v})" class="px-2 py-0.5 rounded ${sc===v?'bg-[var(--primary)] text-[var(--primary-foreground)]':'bg-[var(--secondary)] text-[var(--foreground)]'}">${v} 分</button>`).join('')}
+                    </div>
+                  </details>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      // 5. Calculation
+      const calcHtml = `
+        <div id="sec-calc" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+          <h3 class="text-sm font-bold border-b border-[var(--card-border)] pb-2">五、计算题（3 小题，每题 10 分，共 30 分 · 列式—代入—结果—单位）</h3>
+          <div class="space-y-3">
+            ${ex.calc.map((c, i) => {
+              const key = `${ex.id}_calc_${i}`;
+              const sc = state.examAnswers[key];
+              return `
+                <div class="p-3.5 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-2 text-xs">
+                  <div class="font-semibold text-[var(--foreground)] leading-relaxed">${c.q}</div>
+                  <details class="exam-detail">
+                    <summary class="cursor-pointer text-[var(--link)] font-medium select-none">展开分步阅卷标准解答</summary>
+                    <div class="mt-2 p-3 rounded bg-[var(--card)] border border-[var(--card-border)] space-y-1.5 font-mono leading-relaxed text-[var(--foreground)]">
+                      ${c.steps.map(st => `<div>• ${st}</div>`).join('')}
+                    </div>
+                    <div class="flex items-center gap-1.5 mt-2">
+                      <span class="text-[var(--muted-foreground)]">自评得分：</span>
+                      ${[0, 5, 8, 10].map(v => `<button onclick="gradeSubj('${key}',${v})" class="px-2 py-0.5 rounded ${sc===v?'bg-[var(--primary)] text-[var(--primary-foreground)]':'bg-[var(--secondary)] text-[var(--foreground)]'}">${v} 分</button>`).join('')}
+                    </div>
+                  </details>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        </div>
+      `;
+
+      wrap.innerHTML = mcqHtml + fillHtml + tfHtml + shortHtml + calcHtml;
+    }
+
+    function answerMcq(examId, idx, optIdx) {
+      const ex = EXAMS.find(e => e.id === examId);
+      const item = ex.mcq[idx];
+      const key = `${examId}_mcq_${idx}`;
+      state.examAnswers[key] = optIdx;
+      if (optIdx !== item.ans) {
+        state.mistakes[key] = { type: '选择题', title: ex.title, q: item.q, ans: item.opts[item.ans], exp: item.exp };
+      } else {
+        delete state.mistakes[key];
+      }
+      saveState();
+      renderExam();
+    }
+
+    function gradeFill(examId, idx, status) {
+      const ex = EXAMS.find(e => e.id === examId);
+      const item = ex.fill[idx];
+      const key = `${examId}_fill_${idx}`;
+      state.examAnswers[key] = status;
+      if (status === 'wrong') {
+        state.mistakes[key] = { type: '填空题', title: ex.title, q: item.q, ans: item.ans, exp: item.exp };
+      } else {
+        delete state.mistakes[key];
+      }
+      saveState();
+      renderExam();
+    }
+
+    function answerTf(examId, idx, val) {
+      const ex = EXAMS.find(e => e.id === examId);
+      const item = ex.tf[idx];
+      const key = `${examId}_tf_${idx}`;
+      state.examAnswers[key] = val;
+      if (val !== item.ans) {
+        state.mistakes[key] = { type: '判断题', title: ex.title, q: item.q, ans: item.ans ? '√（正确）' : '×（错误）', exp: item.exp };
+      } else {
+        delete state.mistakes[key];
+      }
+      saveState();
+      renderExam();
+    }
+
+    function gradeSubj(key, val) {
+      state.examAnswers[key] = val;
+      saveState();
+      renderExam();
+    }
+
+    function revealAllCurrentExam() {
+      document.querySelectorAll('#examContent details').forEach(d => d.open = true);
+    }
+
+    function resetCurrentExam() {
+      const ex = EXAMS[currentExamIdx];
+      Object.keys(state.examAnswers).forEach(k => {
+        if (k.startsWith(ex.id + '_')) delete state.examAnswers[k];
+      });
+      saveState();
+      renderExam();
+    }
+
+    // ===================== CALCULATORS =====================
+    function calcGas() {
+      const n = parseFloat(document.getElementById('c1_n').value) || 0;
+      const T = parseFloat(document.getElementById('c1_T').value) || 0;
+      const v1 = parseFloat(document.getElementById('c1_v1').value) || 1;
+      const v2 = parseFloat(document.getElementById('c1_v2').value) || 1;
+      const R = 8.314;
+      if (v1 <= 0 || v2 <= 0) return;
+      const lnRatio = Math.log(v2 / v1);
+      const W = -n * R * T * lnRatio;
+      const Q = -W;
+      const dS = n * R * lnRatio;
+      const dG = -n * R * T * lnRatio;
+      const dir = v2 > v1 ? '膨胀（系统对外做功 W < 0，吸热 Q > 0）' : (v2 < v1 ? '压缩（环境对系统做功 W > 0，放热 Q < 0）' : '无体积变化');
+      document.getElementById('c1_out').innerHTML = `
+        <div class="text-[var(--primary)] font-sans font-semibold">${dir}</div>
+        <div>ΔU = 0 J &nbsp;|&nbsp; ΔH = 0 J</div>
+        <div>W = −nRT ln(V₂/V₁) = <b>${W.toFixed(1)} J</b> (${(W/1000).toFixed(3)} kJ)</div>
+        <div>Q = ΔU − W = <b>${Q.toFixed(1)} J</b> (${(Q/1000).toFixed(3)} kJ)</div>
+        <div>ΔS = nR ln(V₂/V₁) = <b>${dS.toFixed(2)} J·K⁻¹</b></div>
+        <div>ΔG = −nRT ln(V₂/V₁) = <b>${dG.toFixed(1)} J</b></div>
+      `;
+    }
+
+    function calcTemp() {
+      const E = (parseFloat(document.getElementById('c2_E').value) || 0) * 1000;
+      const k1 = parseFloat(document.getElementById('c2_k1').value) || 0;
+      const t1 = parseFloat(document.getElementById('c2_t1').value) || 1;
+      const t2 = parseFloat(document.getElementById('c2_t2').value) || 1;
+      if (t1 <= 0 || t2 <= 0 || k1 <= 0) return;
+      const lnRatio = (E / 8.314) * (1 / t1 - 1 / t2);
+      const k2 = k1 * Math.exp(lnRatio);
+      document.getElementById('c2_out').innerHTML = `
+        <div>1/T₁ − 1/T₂ = ${(1/t1 - 1/t2).toExponential(3)} K⁻¹</div>
+        <div>ln(K₂/K₁) 或 ln(k₂/k₁) = <b>${lnRatio.toFixed(3)}</b></div>
+        <div>倍率 exp(lnRatio) = <b>${Math.exp(lnRatio).toExponential(3)}</b></div>
+        <div>目标值 K₂ 或 k₂ = <b class="text-[var(--primary)]">${k2 < 0.01 || k2 > 10000 ? k2.toExponential(3) : k2.toFixed(4)}</b></div>
+      `;
+    }
+
+    function calcCell() {
+      const E0 = parseFloat(document.getElementById('c3_E0').value) || 0;
+      const z = parseFloat(document.getElementById('c3_z').value) || 1;
+      const Q = parseFloat(document.getElementById('c3_Q').value) || 1;
+      if (z <= 0 || Q <= 0) return;
+      const F = 96485, R = 8.314, T = 298.15;
+      const dG0 = -z * F * E0;
+      const lnK = (z * F * E0) / (R * T);
+      const E = E0 - (0.05916 / z) * Math.log10(Q);
+      document.getElementById('c3_out').innerHTML = `
+        <div>Δ<sub>r</sub>G<sub>m</sub><sup>θ</sup> = −zFE<sup>θ</sup> = <b>${(dG0/1000).toFixed(2)} kJ·mol⁻¹</b> (${dG0.toExponential(3)} J)</div>
+        <div>ln K<sup>θ</sup> = zFE<sup>θ</sup>/(RT) = <b>${lnK.toFixed(2)}</b> &nbsp;(K<sup>θ</sup> ≈ 10<sup>${(lnK/2.302585).toFixed(1)}</sup>)</div>
+        <div>能斯特电动势 E = <b class="text-[var(--primary)]">${E.toFixed(4)} V</b></div>
+      `;
+    }
+
+    function calcPhase() {
+      const S = parseInt(document.getElementById('c4_S').value, 10) || 0;
+      const R = parseInt(document.getElementById('c4_R').value, 10) || 0;
+      const Rp = parseInt(document.getElementById('c4_Rp').value, 10) || 0;
+      const P = parseInt(document.getElementById('c4_P').value, 10) || 1;
+      const C = S - R - Rp;
+      const f = C - P + 2;
+      const f1 = C - P + 1;
+      const f2 = C - P;
+      document.getElementById('c4_out').innerHTML = `
+        <div>独立组分数 C = S − R − R′ = ${S} − ${R} − ${Rp} = <b>${C}</b></div>
+        <div>自由度 f = C − P + 2 = <b class="text-[var(--primary)]">${f}</b></div>
+        <div>恒压条件自由度 f* = C − P + 1 = <b>${f1}</b> &nbsp;|&nbsp; 恒温恒压 f** = <b>${f2}</b></div>
+      `;
+    }
+    function fillCaCO3() {
+      document.getElementById('c4_S').value = 3;
+      document.getElementById('c4_R').value = 1;
+      document.getElementById('c4_Rp').value = 0;
+      document.getElementById('c4_P').value = 3;
+      calcPhase();
+    }
+
+    // ===================== MISTAKES =====================
+    function renderMistakes() {
+      const list = document.getElementById('mistakesList');
+      const keys = Object.keys(state.mistakes);
+      if (!keys.length) {
+        list.innerHTML = `<div class="p-6 text-center text-xs text-[var(--muted-foreground)] bg-[var(--content)] rounded-lg border border-[var(--card-border)]">目前错题本为空 🎉 去刷模拟卷或翻 50 条名词闪卡吧，答错或标“模糊”的会自动收集到这里！</div>`;
+        return;
+      }
+      list.innerHTML = keys.map(k => {
+        const m = state.mistakes[k];
+        return `
+          <div class="p-3 rounded-lg bg-[var(--content)] border border-[var(--card-border)] space-y-1.5 text-xs">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-1.5">
+                <span class="px-1.5 py-0.5 rounded bg-[var(--error)]/15 text-[var(--error)] font-semibold">${m.type}</span>
+                <span class="text-[var(--muted-foreground)]">${m.title}</span>
+              </div>
+              <button onclick="removeMistake('${k}')" class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--success)] font-medium hover:opacity-80">✓ 已掌握，移出</button>
+            </div>
+            <div class="font-semibold text-[var(--foreground)]">${m.q}</div>
+            <div class="text-[var(--primary)]"><b>参考答案：</b>${m.ans}</div>
+            <div class="text-[var(--muted-foreground)]">${m.exp}</div>
+          </div>
+        `;
+      }).join('');
+    }
+    function removeMistake(k) {
+      delete state.mistakes[k];
+      if (k.startsWith('fc_')) state.fcStatus[k.replace('fc_', '')] = 'known';
+      saveState();
+      renderMistakes();
+    }
+    function clearMistakes() {
+      state.mistakes = {};
+      saveState();
+      renderMistakes();
+    }
+
+    // ===================== DASHBOARD STATS =====================
+    function updateDashboard() {
+      const totalTasks = ROADMAP_STAGES.reduce((acc, s) => acc + s.tasks.length, 0);
+      const doneTasks = Object.values(state.tasks).filter(Boolean).length;
+      const knownCards = Object.values(state.fcStatus).filter(v => v === 'known').length;
+      const quizDone = Object.keys(state.examAnswers).filter(k => k.includes('_mcq_') || k.includes('_tf_') || k.includes('_fill_')).length;
+      const wrongCount = Object.keys(state.mistakes).length;
+
+      document.getElementById('statTasks').textContent = `${doneTasks} / ${totalTasks}`;
+      document.getElementById('statCards').textContent = `${knownCards} / 50`;
+      document.getElementById('statQuiz').textContent = `${quizDone} / 90`;
+      document.getElementById('statWrong').textContent = wrongCount;
+
+      const badge = document.getElementById('mistakeBadge');
+      badge.textContent = wrongCount;
+      badge.classList.toggle('hidden', wrongCount === 0);
+
+      const overall = Math.round(((doneTasks / totalTasks) * 0.4 + (knownCards / 50) * 0.3 + Math.min(quizDone / 90, 1) * 0.3) * 100);
+      document.getElementById('overallBar').style.width = overall + '%';
+      document.getElementById('overallPct').textContent = overall + '%';
+    }
+
+    function resetAllProgress() {
+      if (!confirm('确定清空所有勾选进度、闪卡记录和刷题记录吗？')) return;
+      state = { tasks: {}, fcStatus: {}, examAnswers: {}, mistakes: {} };
+      saveState();
+      renderRoadmap();
+      filterFlashcards();
+      renderExam();
+      renderMistakes();
+    }
+
+    // Keyboard shortcuts for Flashcards
+    document.addEventListener('keydown', (e) => {
+      if (currentTab !== 'flashcards' || fcMode !== 'card') return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.code === 'Space') { e.preventDefault(); flipCurrentCard(); }
+      else if (e.code === 'ArrowRight') { stepCard(1); }
+      else if (e.code === 'ArrowLeft') { stepCard(-1); }
+    });
+
+    
+    // ===================== THEME TOGGLE (STANDALONE) =====================
+    function applyTheme(t) {
+      document.documentElement.setAttribute('data-theme', t);
+      const btn = document.getElementById('themeToggle');
+      if (btn) btn.textContent = t === 'dark' ? '☀️ 浅色' : '🌙 深色';
+      try { localStorage.setItem('gzu_pchem_theme', t); } catch (e) {}
+    }
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(cur);
+    }
+    (function initTheme() {
+      let saved = null;
+      try { saved = localStorage.getItem('gzu_pchem_theme'); } catch (e) {}
+      if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) saved = 'dark';
+      applyTheme(saved || 'light');
+    })();
+
+    // ===================== BOOT =====================
+    loadState();
+    initFormulaFilters();
+    renderFormulas();
+    initFlashcards();
+    renderRoadmap();
+    selectExam(0);
+    calcGas();
+    calcTemp();
+    calcCell();
+    calcPhase();
+    updateDashboard();
+    switchTab('roadmap');
+  </script>
+</body>
+</html>
